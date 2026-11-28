@@ -25,14 +25,14 @@
       {
         "id": "urban-1",
         "label": "Урбан-1",
-        "note": "Первомайская, 1",
+        "note": "WhatsApp клуба",
         "wa": "79935284619",
         "default": true
       },
       {
         "id": "urban-2",
         "label": "Урбан-2",
-        "note": "Сулимова, 88",
+        "note": "WhatsApp клуба",
         "wa": "79962181294",
         "default": false
       },
