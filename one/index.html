@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Gym — твой город. Твоя форма. | Глазов</title>
+  <meta name="description" content="Urban Gym — два спортивных клуба в Глазове: тренажёрный зал, групповые программы, бассейн, единоборства и детские занятия. Тренеры, расписание, цены.">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Urban Gym — твой город. Твоя форма.">
+  <meta property="og:description" content="Железо, групповые, бассейн, единоборства и дети. Два клуба в Глазове.">
+  <meta property="og:image" content="../assets/img/hero-gym.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top" class="page-one">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="header" id="header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Urban Gym — наверх">
+      <span class="logo-urban">URBAN</span>
+      <span class="logo-gym">GYM</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#directions">Направления</a>
+      <a href="#trainers">Тренеры</a>
+      <a href="#schedule">Расписание</a>
+      <a href="#prices">Цены</a>
+      <a href="#clubs">Клубы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+      <a class="btn btn-yellow btn-sm header-cta" href="#contacts">Записаться</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media">
+    <img src="../assets/img/hero-gym.jpg" alt="Тренажёрный зал Urban Gym: стойка с гантелями" fetchpriority="high">
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-kicker"><span class="dot"></span> Глазов · 2 клуба · 7 дней в неделю</p>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-line">ТВОЙ ГОРОД.</span>
+        <span class="hero-line hero-line--outline">ТВОЯ</span>
+        <span class="hero-line hero-line--accent">ФОРМА.</span>
+      </h1>
+      <p class="hero-lead">Железо, групповые, бассейн, единоборства и детские направления. Два клуба в Глазове, где тело становится сильнее, а голова — спокойнее.</p>
+      <div class="hero-actions">
+        <a class="btn btn-yellow btn-lg" href="#contacts">Первая тренировка <span>↗</span></a>
+        <a class="btn btn-ghost btn-lg" href="#directions">Смотреть направления</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>2</strong><span>клуба</span></div>
+        <div class="hero-stat"><strong>28</strong><span>направлений</span></div>
+        <div class="hero-stat"><strong>23</strong><span>тренеров</span></div>
+        <div class="hero-stat"><strong>7</strong><span>дней в неделю</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-side-note" aria-hidden="true">
+    <span>STRENGTH</span><span>FLEXIBILITY</span><span>ENDURANCE</span>
+  </div>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>СИЛА</span><i></i><span>ГИБКОСТЬ</span><i></i><span>ВЫНОСЛИВОСТЬ</span><i></i><span>БАССЕЙН</span><i></i><span>ЕДИНОБОРСТВА</span><i></i><span>ДЕТИ</span><i></i><span>СИЛА</span><i></i><span>ГИБКОСТЬ</span><i></i><span>ВЫНОСЛИВОСТЬ</span><i></i><span>БАССЕЙН</span><i></i><span>ЕДИНОБОРСТВА</span><i></i><span>ДЕТИ</span><i></i><span>СИЛА</span><i></i><span>ГИБКОСТЬ</span><i></i><span>ВЫНОСЛИВОСТЬ</span><i></i><span>БАССЕЙН</span><i></i><span>ЕДИНОБОРСТВА</span><i></i><span>ДЕТИ</span><i></i><span>СИЛА</span><i></i><span>ГИБКОСТЬ</span><i></i><span>ВЫНОСЛИВОСТЬ</span><i></i><span>БАССЕЙН</span><i></i><span>ЕДИНОБОРСТВА</span><i></i><span>ДЕТИ</span><i></i>
+    </div>
+  </div>
+</section>
+    <section class="section directions" id="directions" aria-labelledby="directions-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label"><span>01</span> Направления</p>
+        <div class="section-title-row">
+          <h2 class="section-title" id="directions-title">НАЙДИ <em>СВОЁ</em></h2>
+          <p class="section-desc">От первой тренировки до соревновательного пауэрлифтинга. Выбери формат — остальное подскажет тренер.</p>
+        </div>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр направлений">
+        <button class="filter is-active" type="button" data-filter="all">Все</button><button class="filter" type="button" data-filter="strength">Сила</button><button class="filter" type="button" data-filter="cardio">Кардио</button><button class="filter" type="button" data-filter="flex">Гибкость</button><button class="filter" type="button" data-filter="water">Вода</button><button class="filter" type="button" data-filter="kids">Дети</button><button class="filter" type="button" data-filter="fight">Единоборства</button><button class="filter" type="button" data-filter="wellness">Wellness</button>
+      </div>
+      <div class="dir-grid" id="dirGrid">
+        <article class="dir-card" data-cat="strength" data-index="0">
+        <div class="dir-media">
+          <img src="../assets/img/strength.jpg" alt="Силовая тренировка" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Силовая тренировка</h3>
+          <p>Базовая работа с телом и весами: приседания, тяги, жимы, кор. Тренер ставит технику и подбирает нагрузку под уровень группы.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Екатерина Байкова · Иван Мышкин +1</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Силовая тренировка»"></a>
+      </article><article class="dir-card" data-cat="strength" data-index="1">
+        <div class="dir-media">
+          <img src="../assets/img/kids.jpg" alt="Функционал" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Функционал</h3>
+          <p>Круги, интервалы, работа с собственным весом и лёгким оборудованием. Развивает выносливость, координацию и общую физическую форму.</p>
+          <div class="dir-meta"><span>55 мин</span><span>Наталия Адаева · Мария Оглезнева</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Функционал»"></a>
+      </article><article class="dir-card" data-cat="cardio" data-index="2">
+        <div class="dir-media">
+          <img src="../assets/img/aerobic.jpg" alt="Силовая аэробика" loading="lazy">
+          <span class="dir-cat">Кардио</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Силовая аэробика</h3>
+          <p>Музыка, ритм и силовая работа без тяжёлого железа. Кардио и тонус в одном формате — для тех, кто любит энергичные тренировки.</p>
+          <div class="dir-meta"><span>55 мин</span><span>Наталия Адаева</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Силовая аэробика»"></a>
+      </article><article class="dir-card" data-cat="flex" data-index="3">
+        <div class="dir-media">
+          <img src="../assets/img/stretch2.jpg" alt="Lower body &amp; Stretching" loading="lazy">
+          <span class="dir-cat">Гибкость</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Lower body &amp; Stretching</h3>
+          <p>Акцент на ноги и ягодицы, затем глубокий стретчинг. Сила и расслабление в одном занятии, чтобы тело не забивалось.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Ксения Иванова</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Lower body &amp; Stretching»"></a>
+      </article><article class="dir-card" data-cat="strength" data-index="4">
+        <div class="dir-media">
+          <img src="../assets/img/powerlifting.jpg" alt="Пауэрлифтинг" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Пауэрлифтинг</h3>
+          <p>Присед, жим, тяга — с техникой и планом. Подходит и новичкам, и спортсменам, которые готовятся к соревнованиям.</p>
+          <div class="dir-meta"><span>90 мин</span><span>Николай Суслов · Иван Мышкин</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Пауэрлифтинг»"></a>
+      </article><article class="dir-card" data-cat="strength" data-index="5">
+        <div class="dir-media">
+          <img src="../assets/img/gym2.jpg" alt="«Железные люди»" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>«Железные люди»</h3>
+          <p>Силовой проект для тех, кто хочет выйти на новый уровень. База, прогрессия и контроль техники в небольшой группе.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Антон Шалыгин · Андрей Ш.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление ««Железные люди»»"></a>
+      </article><article class="dir-card" data-cat="strength" data-index="6">
+        <div class="dir-media">
+          <img src="../assets/img/weights2.jpg" alt="Проект с Антоном Шалыгиным" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Проект с Антоном Шалыгиным</h3>
+          <p>Авторский силовой проект в Урбан-2: работа на выносливость, технику и общую физическую форму. Формат для тех, кому нужен внешний импульс и план.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Антон Шалыгин</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Проект с Антоном Шалыгиным»"></a>
+      </article><article class="dir-card" data-cat="flex" data-index="7">
+        <div class="dir-media">
+          <img src="../assets/img/yoga.jpg" alt="«Гибкое тело»" loading="lazy">
+          <span class="dir-cat">Гибкость</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>«Гибкое тело»</h3>
+          <p>Цикл из 10 групповых тренировок на гибкость и подвижность. Не нужно быть гибким, чтобы прийти — именно для этого проект и создан.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Екатерина Байкова</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление ««Гибкое тело»»"></a>
+      </article><article class="dir-card" data-cat="flex" data-index="8">
+        <div class="dir-media">
+          <img src="../assets/img/stretch2.jpg" alt="Растяжка и здоровые суставы" loading="lazy">
+          <span class="dir-cat">Гибкость</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Растяжка и здоровые суставы</h3>
+          <p>Мягкая мобильность для всего тела: суставы, связки, глубокие мышцы. Особенно полезно тем, кто много сидит.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Ксения Иванова</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Растяжка и здоровые суставы»"></a>
+      </article><article class="dir-card" data-cat="flex" data-index="9">
+        <div class="dir-media">
+          <img src="../assets/img/stretch2.jpg" alt="Пилатес" loading="lazy">
+          <span class="dir-cat">Гибкость</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Пилатес</h3>
+          <p>Медленная и точная работа с кором, дыханием и осанкой. Учит чувствовать тело и включать нужные мышцы без лишнего напряжения.</p>
+          <div class="dir-meta"><span>55 мин</span><span>Наталия Адаева · Лариса Микрюкова +1</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Пилатес»"></a>
+      </article><article class="dir-card" data-cat="flex" data-index="10">
+        <div class="dir-media">
+          <img src="../assets/img/yoga.jpg" alt="Мягкий фитнес" loading="lazy">
+          <span class="dir-cat">Гибкость</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Мягкий фитнес</h3>
+          <p>Пилатес-формат с бережной нагрузкой. Для восстановления, новичков и тех, кому противопоказаны резкие движения.</p>
+          <div class="dir-meta"><span>55 мин</span><span>Елена Шулятьева</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Мягкий фитнес»"></a>
+      </article><article class="dir-card" data-cat="flex" data-index="11">
+        <div class="dir-media">
+          <img src="../assets/img/yoga.jpg" alt="Хатха-йога" loading="lazy">
+          <span class="dir-cat">Гибкость</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Хатха-йога</h3>
+          <p>Асаны, дыхание и концентрация. Учит замедляться, снимать напряжение и находить баланс между работой и отдыхом.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Танзиля К.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Хатха-йога»"></a>
+      </article><article class="dir-card" data-cat="wellness" data-index="12">
+        <div class="dir-media">
+          <img src="../assets/img/yoga.jpg" alt="Женское здоровье" loading="lazy">
+          <span class="dir-cat">Wellness</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Женское здоровье</h3>
+          <p>Бережная работа с кором, дыханием и телом с учётом женской физиологии. Формат для восстановления и заботы о себе.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Дарья Д.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Женское здоровье»"></a>
+      </article><article class="dir-card" data-cat="cardio" data-index="13">
+        <div class="dir-media">
+          <img src="../assets/img/aerobic.jpg" alt="Степ" loading="lazy">
+          <span class="dir-cat">Кардио</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Степ</h3>
+          <p>Классическая степ-аэробика под музыку. Кардио, координация и хорошее настроение без сложных связок.</p>
+          <div class="dir-meta"><span>55 мин</span><span>Наталия Адаева</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Степ»"></a>
+      </article><article class="dir-card" data-cat="cardio" data-index="14">
+        <div class="dir-media">
+          <img src="../assets/img/gym2.jpg" alt="Степ + функционал + растяжка" loading="lazy">
+          <span class="dir-cat">Кардио</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Степ + функционал + растяжка</h3>
+          <p>Три формата в одном занятии: разогрев на степе, функциональный блок и растяжка в финале. Полноценная тренировка за один визит.</p>
+          <div class="dir-meta"><span>75 мин</span><span>Наталия Адаева</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Степ + функционал + растяжка»"></a>
+      </article><article class="dir-card" data-cat="cardio" data-index="15">
+        <div class="dir-media">
+          <img src="../assets/img/gym2.jpg" alt="Сайкл" loading="lazy">
+          <span class="dir-cat">Кардио</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Сайкл</h3>
+          <p>Кардио на велотренажёрах под музыку. Интервалы, подъёмы и спринты — нагрузка регулируется каждым участником.</p>
+          <div class="dir-meta"><span>45 мин</span><span>Танзиля К. · Лариса Микрюкова</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Сайкл»"></a>
+      </article><article class="dir-card" data-cat="cardio" data-index="16">
+        <div class="dir-media">
+          <img src="../assets/img/kids.jpg" alt="Джампинг" loading="lazy">
+          <span class="dir-cat">Кардио</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Джампинг</h3>
+          <p>Прыжки на мини-батутах под музыку. Мягкая нагрузка на суставы, высокий расход энергии и много движения.</p>
+          <div class="dir-meta"><span>45 мин</span><span>Мартьянова М.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Джампинг»"></a>
+      </article><article class="dir-card" data-cat="water" data-index="17">
+        <div class="dir-media">
+          <img src="../assets/img/pool.jpg" alt="Аквафитнес" loading="lazy">
+          <span class="dir-cat">Вода</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Аквафитнес</h3>
+          <p>Тренировка в воде: сопротивление, выталкивание и мягкая нагрузка на суставы. Подходит для любого уровня и после травм.</p>
+          <div class="dir-meta"><span>45 мин</span><span>Лариса Микрюкова</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Аквафитнес»"></a>
+      </article><article class="dir-card" data-cat="water" data-index="18">
+        <div class="dir-media">
+          <img src="../assets/img/swim2.jpg" alt="Детское плавание" loading="lazy">
+          <span class="dir-cat">Вода</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Детское плавание</h3>
+          <p>Группы 5–12 лет в большом бассейне. Техника, дыхание, смелость на воде и безопасность. Для посещения нужна справка от врача.</p>
+          <div class="dir-meta"><span>45 мин</span><span>Дмитрий Исаков · Сергей В.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Детское плавание»"></a>
+      </article><article class="dir-card" data-cat="water" data-index="19">
+        <div class="dir-media">
+          <img src="../assets/img/pool.jpg" alt="Раннее плавание" loading="lazy">
+          <span class="dir-cat">Вода</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Раннее плавание</h3>
+          <p>Малый бассейн для детей 3,5–7 лет. Первое знакомство с водой в игровой форме, без давления и слёз.</p>
+          <div class="dir-meta"><span>40 мин</span><span>Сергей В.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Раннее плавание»"></a>
+      </article><article class="dir-card" data-cat="fight" data-index="20">
+        <div class="dir-media">
+          <img src="../assets/img/karate.jpg" alt="Каратэ" loading="lazy">
+          <span class="dir-cat">Единоборства</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Каратэ</h3>
+          <p>Техника, стойки, удары и дисциплина. Детские группы 4+ и 7+, отдельные взрослые занятия. Без агрессии, с уважением к партнёру.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Николай Рылов</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Каратэ»"></a>
+      </article><article class="dir-card" data-cat="fight" data-index="21">
+        <div class="dir-media">
+          <img src="../assets/img/boxing.jpg" alt="Бокс" loading="lazy">
+          <span class="dir-cat">Единоборства</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Бокс</h3>
+          <p>Техника ударов, работа в парах, функционал. Для тех, кто хочет уверенность, координацию и хорошую физическую форму.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Мамедов Т.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Бокс»"></a>
+      </article><article class="dir-card" data-cat="kids" data-index="22">
+        <div class="dir-media">
+          <img src="../assets/img/kids.jpg" alt="Детский фитнес" loading="lazy">
+          <span class="dir-cat">Дети</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Детский фитнес</h3>
+          <p>Игровые тренировки для детей: сила, ловкость, координация и привычка двигаться. Без скучных упражнений.</p>
+          <div class="dir-meta"><span>50 мин</span><span>Станислав Брыляков</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Детский фитнес»"></a>
+      </article><article class="dir-card" data-cat="kids" data-index="23">
+        <div class="dir-media">
+          <img src="../assets/img/kids.jpg" alt="Детский функционал + растяжка" loading="lazy">
+          <span class="dir-cat">Дети</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Детский функционал + растяжка</h3>
+          <p>Функциональный блок и растяжка для детей 5+. Работа с осанкой, координацией и гибкостью в понятном формате.</p>
+          <div class="dir-meta"><span>50 мин</span><span>Юлия Докучаева</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Детский функционал + растяжка»"></a>
+      </article><article class="dir-card" data-cat="kids" data-index="24">
+        <div class="dir-media">
+          <img src="../assets/img/dance.jpg" alt="Baby Dance" loading="lazy">
+          <span class="dir-cat">Дети</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Baby Dance</h3>
+          <p>Музыка, ритм и первые движения для малышей от 1,5 до 5 лет. Мягкая адаптация, координация и радость движения.</p>
+          <div class="dir-meta"><span>40 мин</span><span>Дементьева А.</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Baby Dance»"></a>
+      </article><article class="dir-card" data-cat="strength" data-index="25">
+        <div class="dir-media">
+          <img src="../assets/img/personal.jpg" alt="Персональные тренировки" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Персональные тренировки</h3>
+          <p>Индивидуальная программа под цель: сила, снижение веса, восстановление после травм, подготовка к соревнованиям. Время и формат — по договорённости.</p>
+          <div class="dir-meta"><span>60 мин</span><span>Николай Суслов · Иван Мышкин +2</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Персональные тренировки»"></a>
+      </article><article class="dir-card" data-cat="wellness" data-index="26">
+        <div class="dir-media">
+          <img src="../assets/img/yoga.jpg" alt="Парение и медитация" loading="lazy">
+          <span class="dir-cat">Wellness</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>Парение и медитация</h3>
+          <p>Wellness-сессии в Аквацентре «Кристалл»: парение, ароматы, музыка и медитация. Восстановление после нагрузок и перезагрузка.</p>
+          <div class="dir-meta"><span>90 мин</span><span>Анжела</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление «Парение и медитация»"></a>
+      </article><article class="dir-card" data-cat="strength" data-index="27">
+        <div class="dir-media">
+          <img src="../assets/img/weights2.jpg" alt="«студентКА»" loading="lazy">
+          <span class="dir-cat">Сила</span>
+          <span class="dir-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="dir-body">
+          <h3>«студентКА»</h3>
+          <p>Проект для молодёжи 10–25 лет: 3 месяца тренировок, чтобы стать сильнее, выносливее и увереннее. Школа, колледж или универ — не помеха.</p>
+          <div class="dir-meta"><span>3 месяца</span><span>Екатерина Байкова · Артём Куприч +1</span></div>
+        </div>
+        <a class="dir-hit" href="#contacts" aria-label="Записаться на направление ««студентКА»»"></a>
+      </article>
+      </div>
+      <div class="dir-more">
+        <button class="btn btn-outline" type="button" id="showAll">Показать все 28 направлений <span>↓</span></button>
+        <span class="dir-count" id="dirCount">Показано 9 из 28</span>
+      </div>
+    </div>
+  </section>
+    <section class="section trainers" id="trainers" aria-labelledby="trainers-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-label"><span>02</span> Команда</p>
+      <div class="section-title-row">
+        <h2 class="section-title" id="trainers-title">ТЕ, КТО <em>ВЕДЁТ</em></h2>
+        <p class="section-desc">23 тренеров: силовые, групповые, вода, единоборства, дети и wellness. Нажми на карточку — расскажем подробнее.</p>
+      </div>
+    </div>
+    <div class="trainers-controls">
+      <button class="round-btn" type="button" id="trainersPrev" aria-label="Предыдущие тренеры">←</button>
+      <button class="round-btn" type="button" id="trainersNext" aria-label="Следующие тренеры">→</button>
+    </div>
+  </div>
+  <div class="trainers-viewport">
+    <div class="trainers-track" id="trainersTrack">
+      <article class="trainer-card" data-trainer="baikova">
+  <div class="trainer-top">
+    <span class="trainer-index">01</span>
+    <span class="trainer-initials" aria-hidden="true">ЕБ</span>
+    <span class="trainer-badge">Автор проектов</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Екатерина Байкова</h3>
+    <p class="trainer-role">Силовые программы · растяжка</p>
+    <div class="trainer-tags"><span>Сила</span><span>Мобильность</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="baikova">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="ivanova">
+  <div class="trainer-top">
+    <span class="trainer-index">02</span>
+    <span class="trainer-initials" aria-hidden="true">КИ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Ксения Иванова</h3>
+    <p class="trainer-role">Растяжка · здоровые суставы</p>
+    <div class="trainer-tags"><span>Стретчинг</span><span>Суставы</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="ivanova">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="adaeva">
+  <div class="trainer-top">
+    <span class="trainer-index">03</span>
+    <span class="trainer-initials" aria-hidden="true">НА</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Наталия Адаева</h3>
+    <p class="trainer-role">Пилатес · функционал · степ</p>
+    <div class="trainer-tags"><span>Пилатес</span><span>Степ</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="adaeva">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="mikryukova">
+  <div class="trainer-top">
+    <span class="trainer-index">04</span>
+    <span class="trainer-initials" aria-hidden="true">ЛМ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Лариса Микрюкова</h3>
+    <p class="trainer-role">Аквафитнес · пилатес · сайкл</p>
+    <div class="trainer-tags"><span>Вода</span><span>Пилатес</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="mikryukova">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="oglezneva">
+  <div class="trainer-top">
+    <span class="trainer-index">05</span>
+    <span class="trainer-initials" aria-hidden="true">МО</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Мария Оглезнева</h3>
+    <p class="trainer-role">Функциональный тренинг</p>
+    <div class="trainer-tags"><span>Функционал</span><span>Интервалы</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="oglezneva">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="rylov">
+  <div class="trainer-top">
+    <span class="trainer-index">06</span>
+    <span class="trainer-initials" aria-hidden="true">НР</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Николай Рылов</h3>
+    <p class="trainer-role">Каратэ · дети и взрослые</p>
+    <div class="trainer-tags"><span>Каратэ</span><span>Дети</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="rylov">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="isakov">
+  <div class="trainer-top">
+    <span class="trainer-index">07</span>
+    <span class="trainer-initials" aria-hidden="true">ДИ</span>
+    <span class="trainer-badge">МС России · Заслуженный тренер УР</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Дмитрий Исаков</h3>
+    <p class="trainer-role">Плавание · дети</p>
+    <div class="trainer-tags"><span>Плавание</span><span>Дети</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="isakov">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="sergey">
+  <div class="trainer-top">
+    <span class="trainer-index">08</span>
+    <span class="trainer-initials" aria-hidden="true">СВ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Сергей В.</h3>
+    <p class="trainer-role">Детское плавание</p>
+    <div class="trainer-tags"><span>Плавание</span><span>Дети</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="sergey">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="tanzilya">
+  <div class="trainer-top">
+    <span class="trainer-index">09</span>
+    <span class="trainer-initials" aria-hidden="true">ТК</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Танзиля К.</h3>
+    <p class="trainer-role">Хатха-йога · сайкл</p>
+    <div class="trainer-tags"><span>Йога</span><span>Сайкл</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="tanzilya">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="mamedov">
+  <div class="trainer-top">
+    <span class="trainer-index">10</span>
+    <span class="trainer-initials" aria-hidden="true">МТ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Мамедов Т.</h3>
+    <p class="trainer-role">Бокс</p>
+    <div class="trainer-tags"><span>Бокс</span><span>Техника</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="mamedov">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="martyanova">
+  <div class="trainer-top">
+    <span class="trainer-index">11</span>
+    <span class="trainer-initials" aria-hidden="true">ММ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Мартьянова М.</h3>
+    <p class="trainer-role">Джампинг · кардио</p>
+    <div class="trainer-tags"><span>Джампинг</span><span>Кардио</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="martyanova">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="dementeva">
+  <div class="trainer-top">
+    <span class="trainer-index">12</span>
+    <span class="trainer-initials" aria-hidden="true">ДА</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Дементьева А.</h3>
+    <p class="trainer-role">Baby Dance · дети</p>
+    <div class="trainer-tags"><span>Дети</span><span>Танец</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="dementeva">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="brylyakov">
+  <div class="trainer-top">
+    <span class="trainer-index">13</span>
+    <span class="trainer-initials" aria-hidden="true">СБ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Станислав Брыляков</h3>
+    <p class="trainer-role">Детский фитнес</p>
+    <div class="trainer-tags"><span>Дети</span><span>Сила</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="brylyakov">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="dokuchaeva">
+  <div class="trainer-top">
+    <span class="trainer-index">14</span>
+    <span class="trainer-initials" aria-hidden="true">ЮД</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Юлия Докучаева</h3>
+    <p class="trainer-role">Детский функционал · растяжка</p>
+    <div class="trainer-tags"><span>Дети</span><span>Функционал</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="dokuchaeva">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="shulyatyeva">
+  <div class="trainer-top">
+    <span class="trainer-index">15</span>
+    <span class="trainer-initials" aria-hidden="true">ЕШ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Елена Шулятьева</h3>
+    <p class="trainer-role">Мягкий фитнес · пилатес</p>
+    <div class="trainer-tags"><span>Пилатес</span><span>Мягкая нагрузка</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="shulyatyeva">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="suslov">
+  <div class="trainer-top">
+    <span class="trainer-index">16</span>
+    <span class="trainer-initials" aria-hidden="true">НС</span>
+    <span class="trainer-badge">Тренер федерации</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Николай Суслов</h3>
+    <p class="trainer-role">Пауэрлифтинг</p>
+    <div class="trainer-tags"><span>Пауэрлифтинг</span><span>Сила</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="suslov">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="myshkin">
+  <div class="trainer-top">
+    <span class="trainer-index">17</span>
+    <span class="trainer-initials" aria-hidden="true">ИМ</span>
+    <span class="trainer-badge">Призёр ЧПФО</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Иван Мышкин</h3>
+    <p class="trainer-role">Пауэрлифтинг · силовая подготовка</p>
+    <div class="trainer-tags"><span>Пауэрлифтинг</span><span>Сила</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="myshkin">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="shalygin">
+  <div class="trainer-top">
+    <span class="trainer-index">18</span>
+    <span class="trainer-initials" aria-hidden="true">АШ</span>
+    <span class="trainer-badge">Автор проекта</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Антон Шалыгин</h3>
+    <p class="trainer-role">Авторский проект · силовая выносливость</p>
+    <div class="trainer-tags"><span>Сила</span><span>Выносливость</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="shalygin">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="andrey">
+  <div class="trainer-top">
+    <span class="trainer-index">19</span>
+    <span class="trainer-initials" aria-hidden="true">АШ</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Андрей Ш.</h3>
+    <p class="trainer-role">«Железные люди» · силовая работа</p>
+    <div class="trainer-tags"><span>Сила</span><span>Техника</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="andrey">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="angela">
+  <div class="trainer-top">
+    <span class="trainer-index">20</span>
+    <span class="trainer-initials" aria-hidden="true">А</span>
+    <span class="trainer-badge">Wellness-проекты</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Анжела</h3>
+    <p class="trainer-role">Парение · медитация</p>
+    <div class="trainer-tags"><span>Wellness</span><span>Восстановление</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="angela">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="darya">
+  <div class="trainer-top">
+    <span class="trainer-index">21</span>
+    <span class="trainer-initials" aria-hidden="true">ДД</span>
+    
+  </div>
+  <div class="trainer-info">
+    <h3>Дарья Д.</h3>
+    <p class="trainer-role">Женское здоровье</p>
+    <div class="trainer-tags"><span>Женское здоровье</span><span>Мягкая нагрузка</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="darya">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="kuprich">
+  <div class="trainer-top">
+    <span class="trainer-index">22</span>
+    <span class="trainer-initials" aria-hidden="true">АК</span>
+    <span class="trainer-badge">Автор проекта</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Артём Куприч</h3>
+    <p class="trainer-role">«студентКА» · функционал</p>
+    <div class="trainer-tags"><span>Проект</span><span>Функционал</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="kuprich">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article><article class="trainer-card" data-trainer="kasimov">
+  <div class="trainer-top">
+    <span class="trainer-index">23</span>
+    <span class="trainer-initials" aria-hidden="true">ВК</span>
+    <span class="trainer-badge">Автор проекта</span>
+  </div>
+  <div class="trainer-info">
+    <h3>Василь Касимов</h3>
+    <p class="trainer-role">«студентКА» · силовая подготовка</p>
+    <div class="trainer-tags"><span>Проект</span><span>Сила</span></div>
+    <button class="trainer-more" type="button" data-open-trainer="kasimov">О тренере <span aria-hidden="true">↗</span></button>
+  </div>
+</article>
+    </div>
+  </div>
+  <div class="container">
+    <p class="trainers-hint"><span>←</span> Листай карточки <span>→</span></p>
+  </div>
+</section>
+    <section class="section schedule" id="schedule" aria-labelledby="schedule-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-label section-label--dark"><span>03</span> Расписание</p>
+      <div class="section-title-row">
+        <h2 class="section-title section-title--light" id="schedule-title">НЕДЕЛЯ <em>В РИТМЕ</em></h2>
+        <p class="section-desc section-desc--light">Групповые занятия на 23–29 ноября. Выбери клуб и день. Запись обязательна — в приложении fitness365 или по телефону.</p>
+      </div>
+    </div>
+    <div class="schedule-shell">
+      <div class="club-switch" id="clubSwitch" role="tablist" aria-label="Выбор клуба">
+        <button class="club-tab is-active" type="button" data-club="one" role="tab" aria-selected="true">
+          <span class="club-tab-index">01</span>
+          <span><b>Урбан-1</b><small>Первомайская, 1</small></span>
+          <span class="club-tab-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="club-tab" type="button" data-club="two" role="tab" aria-selected="false">
+          <span class="club-tab-index">02</span>
+          <span><b>Урбан-2</b><small>Сулимова, 88 · бассейн</small></span>
+          <span class="club-tab-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <div class="day-switch" id="daySwitch" role="tablist" aria-label="Выбор дня"></div>
+      <div class="schedule-list" id="scheduleList" aria-live="polite"></div>
+      <div class="schedule-foot">
+        <p>Расписание может меняться. Актуальные занятия и запись — в <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">сообществе ВКонтакте</a> и по телефону клуба.</p>
+        <a class="btn btn-yellow btn-sm" href="#contacts">Записаться</a>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="section clubs" id="clubs" aria-labelledby="clubs-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label"><span>04</span> Клубы</p>
+        <div class="section-title-row">
+          <h2 class="section-title" id="clubs-title">ДВА АДРЕСА.<br><em>ОДИН ХАРАКТЕР.</em></h2>
+          <p class="section-desc">Первомайская — железо, групповые и единоборства. Сулимова — бассейн, сауна и большие залы. Абонемент «Месяц» действует в обоих.</p>
+        </div>
+      </div>
+      <div class="club-grid"><article class="club-card">
+    <div class="club-media">
+      <img src="../assets/img/gym2.jpg" alt="Урбан-1 — ул. Первомайская, 1" loading="lazy">
+      <span class="club-index">01</span>
+    </div>
+    <div class="club-body">
+      <div class="club-heading">
+        <h3>Урбан-1</h3>
+        <span class="club-city">Глазов</span>
+      </div>
+      <p class="club-address">ул. Первомайская, 1</p>
+      <ul class="club-features"><li>Тренажёрный зал</li><li>Зал групповых программ</li><li>Зал единоборств</li><li>Солярий</li><li>ИК-кабина</li></ul>
+      <div class="club-hours"><span>Пн–Пт: 8:00–23:00</span><span>Сб–Вс: 8:00–22:00</span></div>
+      <div class="club-actions">
+        <a class="club-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+        <a class="club-map" href="https://yandex.ru/maps/?text=%D0%93%D0%BB%D0%B0%D0%B7%D0%BE%D0%B2%2C%20%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%2C%201" target="_blank" rel="noopener">Маршрут <span>↗</span></a>
+      </div>
+    </div>
+  </article><article class="club-card">
+    <div class="club-media">
+      <img src="../assets/img/pool.jpg" alt="Урбан-2 — ул. Сулимова, 88" loading="lazy">
+      <span class="club-index">02</span>
+    </div>
+    <div class="club-body">
+      <div class="club-heading">
+        <h3>Урбан-2</h3>
+        <span class="club-city">Глазов</span>
+      </div>
+      <p class="club-address">ул. Сулимова, 88</p>
+      <ul class="club-features"><li>Бассейн</li><li>Тренажёрный зал</li><li>Групповые программы</li><li>Сауна</li><li>Детские занятия</li></ul>
+      <div class="club-hours"><span>Пн–Пт: 7:00–23:00</span><span>Сб–Вс: 8:00–22:00</span></div>
+      <div class="club-actions">
+        <a class="club-phone" href="tel:+79962181294">8 (996) 218-12-94</a>
+        <a class="club-map" href="https://yandex.ru/maps/?text=%D0%93%D0%BB%D0%B0%D0%B7%D0%BE%D0%B2%2C%20%D0%A1%D1%83%D0%BB%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0%2C%2088" target="_blank" rel="noopener">Маршрут <span>↗</span></a>
+      </div>
+    </div>
+  </article></div>
+    </div>
+  </section>
+    <section class="section prices" id="prices" aria-labelledby="prices-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label"><span>05</span> Цены</p>
+        <div class="section-title-row">
+          <h2 class="section-title" id="prices-title">БЕЗ <em>СКРЫТЫХ</em> ПЛАТЕЖЕЙ</h2>
+          <p class="section-desc">Три простых тарифа. Групповые включены в «Месяц» и «Год». Актуальные условия и справки — по телефону клуба.</p>
+        </div>
+      </div>
+      <div class="price-grid"><article class="price-card">
+    <div class="price-top">
+      <span class="price-name">Разовое</span>
+      
+    </div>
+    <div class="price-value"><strong>450</strong><span>₽ / визит</span></div>
+    <p class="price-note">Познакомиться с клубом</p>
+    <ul class="price-features"><li><i aria-hidden="true">✓</i>Тренажёрный зал</li><li><i aria-hidden="true">✓</i>Раздевалка и душ</li><li><i aria-hidden="true">✓</i>Действует весь день</li></ul>
+    <a class="btn btn-outline btn-block" href="#contacts">Выбрать тариф</a>
+  </article><article class="price-card is-featured">
+    <div class="price-top">
+      <span class="price-name">Месяц</span>
+      <span class="price-badge">Выбор большинства</span>
+    </div>
+    <div class="price-value"><strong>3 900</strong><span>₽ / 30 дней</span></div>
+    <p class="price-note">Оптимальный выбор</p>
+    <ul class="price-features"><li><i aria-hidden="true">✓</i>Неограниченный доступ</li><li><i aria-hidden="true">✓</i>Групповые занятия</li><li><i aria-hidden="true">✓</i>Оба клуба</li><li><i aria-hidden="true">✓</i>Сауна и ИК-кабина</li></ul>
+    <a class="btn btn-dark btn-block" href="#contacts">Выбрать тариф</a>
+  </article><article class="price-card">
+    <div class="price-top">
+      <span class="price-name">Год</span>
+      
+    </div>
+    <div class="price-value"><strong>29 900</strong><span>₽ / 12 месяцев</span></div>
+    <p class="price-note">Максимальная выгода</p>
+    <ul class="price-features"><li><i aria-hidden="true">✓</i>Всё из тарифа «Месяц»</li><li><i aria-hidden="true">✓</i>2 месяца в подарок</li><li><i aria-hidden="true">✓</i>Заморозка на 30 дней</li><li><i aria-hidden="true">✓</i>Персональная программа</li></ul>
+    <a class="btn btn-outline btn-block" href="#contacts">Выбрать тариф</a>
+  </article></div>
+      <div class="price-extra">
+        <div class="price-extra-head">
+          <span>Дополнительно</span>
+          <a href="#contacts">Уточнить →</a>
+        </div>
+        <ul class="price-extra-list"><li><span>Персональная тренировка</span><b>1 600 ₽</b></li><li><span>Детское плавание · месяц</span><b>3 200 ₽</b></li><li><span>Аквафитнес · 8 занятий</span><b>3 600 ₽</b></li><li><span>Студенческий абонемент · месяц</span><b>2 400 ₽</b></li></ul>
+      </div>
+    </div>
+  </section>
+    <section class="gallery-section" aria-label="Атмосфера клуба">
+    <div class="gallery-head container">
+      <p class="section-label"><span>06</span> Атмосфера</p>
+      <p class="gallery-note">Здесь не надо быть готовым. Здесь надо начать.</p>
+    </div>
+    <div class="gallery-marquee">
+      <div class="gallery-track"><figure class="gallery-item"><img src="../assets/img/gym2.jpg" alt="Тренажёрный зал" loading="lazy"><figcaption>Тренажёрный зал</figcaption></figure><figure class="gallery-item"><img src="../assets/img/stretch.jpg" alt="Групповые программы" loading="lazy"><figcaption>Групповые программы</figcaption></figure><figure class="gallery-item"><img src="../assets/img/pool.jpg" alt="Бассейн" loading="lazy"><figcaption>Бассейн</figcaption></figure><figure class="gallery-item"><img src="../assets/img/boxing.jpg" alt="Единоборства" loading="lazy"><figcaption>Единоборства</figcaption></figure><figure class="gallery-item"><img src="../assets/img/kids.jpg" alt="Детские занятия" loading="lazy"><figcaption>Детские занятия</figcaption></figure><figure class="gallery-item"><img src="../assets/img/yoga.jpg" alt="Гибкость и восстановление" loading="lazy"><figcaption>Гибкость и восстановление</figcaption></figure><figure class="gallery-item"><img src="../assets/img/gym2.jpg" alt="Тренажёрный зал" loading="lazy"><figcaption>Тренажёрный зал</figcaption></figure><figure class="gallery-item"><img src="../assets/img/stretch.jpg" alt="Групповые программы" loading="lazy"><figcaption>Групповые программы</figcaption></figure><figure class="gallery-item"><img src="../assets/img/pool.jpg" alt="Бассейн" loading="lazy"><figcaption>Бассейн</figcaption></figure><figure class="gallery-item"><img src="../assets/img/boxing.jpg" alt="Единоборства" loading="lazy"><figcaption>Единоборства</figcaption></figure><figure class="gallery-item"><img src="../assets/img/kids.jpg" alt="Детские занятия" loading="lazy"><figcaption>Детские занятия</figcaption></figure><figure class="gallery-item"><img src="../assets/img/yoga.jpg" alt="Гибкость и восстановление" loading="lazy"><figcaption>Гибкость и восстановление</figcaption></figure></div>
+    </div>
+  </section>
+    <section class="cta" id="contacts" aria-labelledby="cta-title">
+  <div class="container cta-inner">
+    <div class="cta-copy">
+      <p class="section-label"><span>07</span> Запись</p>
+      <h2 id="cta-title">ПЕРВЫЙ ШАГ<br><em>ЗА ТОБОЙ.</em></h2>
+      <p>Оставь имя и телефон — откроется WhatsApp с готовым сообщением. Или позвони напрямую: подскажем клуб, направление и время.</p>
+      <div class="cta-contacts">
+        <a href="tel:+79935284619"><span>Урбан-1</span>+7 (993) 528-46-19</a>
+        <a href="tel:+79962181294"><span>Урбан-2</span>8 (996) 218-12-94</a>
+      </div>
+    </div>
+    <form class="lead-form js-lead-form" data-club="Урбан-1" novalidate>
+      <div class="form-row">
+        <label class="field"><span>Как тебя зовут</span><input type="text" name="name" autocomplete="name" placeholder="Имя" required></label>
+        <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      </div>
+      <label class="field"><span>Что интересует</span>
+        <select name="goal">
+          <option>Тренажёрный зал</option>
+          <option>Групповые программы</option>
+          <option>Бассейн и аквафитнес</option>
+          <option>Единоборства</option>
+          <option>Детские занятия</option>
+          <option>Персональный тренер</option>
+          <option>Пока не знаю — подскажите</option>
+        </select>
+      </label>
+      <button class="btn btn-dark btn-block" type="submit">Записаться в WhatsApp <span>↗</span></button>
+      <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Сообщение откроется в WhatsApp — автоматически ничего не отправляется.</p>
+    </form>
+  </div>
+</section>
+  </main>
+  <footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="logo logo--footer" href="#top" aria-label="Urban Gym — наверх"><span class="logo-urban">URBAN</span><span class="logo-gym">GYM</span></a>
+      <p>Спортивный клуб «Урбан Джим».<br>Глазов, Удмуртская Республика.</p>
+      <div class="footer-social">
+        <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">ВКонтакте ↗</a>
+        <a href="https://wa.me/79935284619" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Навигация в подвале">
+      <span>Разделы</span>
+      <a href="#directions">Направления</a>
+      <a href="#trainers">Тренеры</a>
+      <a href="#schedule">Расписание</a>
+      <a href="#prices">Цены</a>
+      <a href="#clubs">Клубы</a>
+    </nav>
+    <div class="footer-contacts">
+      <span>Клубы</span>
+      <a href="tel:+79935284619">Урбан-1 · +7 (993) 528-46-19</a>
+      <a href="tel:+79962181294">Урбан-2 · 8 (996) 218-12-94</a>
+      <p>Урбан-1: 8:00–23:00<br>Урбан-2: 7:00–23:00<br>Сб–Вс: 8:00–22:00</p>
+    </div>
+    <div class="footer-concept">
+      <span>Концепт</span>
+      <p>Одностраничный вариант сайта. Второй вариант — многостраничный.</p>
+      <a class="footer-concept-link" href="../multi/index.html">Смотреть вариант 02 <b>↗</b></a>
+      <a class="footer-concept-link footer-concept-link--muted" href="../index.html">Все концепты</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Urban Gym · Глазов</span>
+    <span>Не является публичной офертой</span>
+    <a href="#top">Наверх ↑</a>
+  </div>
+</footer>
+  <a class="variant-pill" href="../multi/index.html"><span>Вариант 02</span> Multi-page <b>↗</b></a>
+  <div class="modal" id="trainerModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalName">
+    <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">×</button>
+    <div class="modal-visual">
+      <span class="modal-initials" id="modalInitials"></span>
+      <span class="modal-badge" id="modalBadge"></span>
+      <span class="modal-quote" id="modalQuote"></span>
+    </div>
+    <div class="modal-body">
+      <p class="modal-role" id="modalRole"></p>
+      <h2 id="modalName"></h2>
+      <p class="modal-bio" id="modalBio"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-classes"><span>Ведёт занятия</span><ul id="modalClasses"></ul></div>
+      <a class="btn btn-yellow btn-block" href="#contacts" data-close-modal>Записаться <span>↗</span></a>
+    </div>
+  </div>
+</div>
+  <script type="application/json" id="trainers-data">{"baikova":{"name":"Екатерина Байкова","role":"Силовые программы · растяжка","initials":"ЕБ","bio":"Автор проектов «Гибкое тело» и «студентКА». Ведёт силовые тренировки и растяжку в Урбан-1. Помогает выстроить технику с нуля, подтянуть тело и сохранить интерес к тренировкам.","quote":"Сила и гибкость не спорят. Они работают вместе.","tags":["Сила","Мобильность","Авторские проекты"],"badge":"Автор проектов","classes":["Силовая тренировка","«Гибкое тело»","«студентКА»"]},"ivanova":{"name":"Ксения Иванова","role":"Растяжка · здоровые суставы","initials":"КИ","bio":"Мягкая работа с подвижностью, суставами и глубокими мышцами. Подходит новичкам, людям с сидячей работой и тем, кто хочет двигаться свободнее.","quote":"Гибкость — это не шпагат. Это лёгкость в быту.","tags":["Стретчинг","Суставы","Кор"],"badge":"","classes":["Растяжка и здоровые суставы","Lower body & Stretching"]},"adaeva":{"name":"Наталия Адаева","role":"Пилатес · функционал · степ","initials":"НА","bio":"Универсальный инструктор групповых программ: от пилатеса до силовой аэробики. Собирает тренировки так, чтобы было интересно, понятно и безопасно для спины и коленей.","quote":"Хорошая групповая тренировка — та, после которой хочется вернуться.","tags":["Пилатес","Степ","Функционал"],"badge":"","classes":["Пилатес","Функционал","Степ","Силовая аэробика","Степ + функционал + растяжка"]},"mikryukova":{"name":"Лариса Микрюкова","role":"Аквафитнес · пилатес · сайкл","initials":"ЛМ","bio":"Работает с водой и залом. Аквафитнес — её база: бережная нагрузка для всех, кто хочет тренироваться и разгрузить суставы. Также ведёт пилатес и сайкл.","quote":"В воде тело двигается свободнее — и это чувствуют даже те, кто давно не тренировался.","tags":["Вода","Пилатес","Кардио"],"badge":"","classes":["Аквафитнес","Пилатес","Сайкл + растяжка"]},"oglezneva":{"name":"Мария Оглезнева","role":"Функциональный тренинг","initials":"МО","bio":"Функционал без монотонности: круги, интервалы, работа на выносливость и координацию. Нагрузка подбирается под уровень группы.","quote":"Тело создано для движения. Осталось вспомнить, как это — двигаться.","tags":["Функционал","Интервалы","Выносливость"],"badge":"","classes":["Функционал","Functional Training"]},"rylov":{"name":"Николай Рылов","role":"Каратэ · дети и взрослые","initials":"НР","bio":"Тренер по каратэ. Ведёт детские и взрослые группы в обоих клубах. Техника, дисциплина, уважение к сопернику и удовольствие от движения.","quote":"Каратэ начинается с уважения — к залу, к тренеру, к себе.","tags":["Каратэ","Дети","Дисциплина"],"badge":"","classes":["Каратэ 4+","Каратэ 7+"]},"isakov":{"name":"Дмитрий Исаков","role":"Плавание · дети","initials":"ДИ","bio":"Мастер спорта России по плаванию, заслуженный тренер Удмуртской Республики, стаж 30 лет. Воспитал мастеров спорта и призёров первенства Европы. Ведёт детские группы в большом бассейне.","quote":"Сначала вода должна стать другом. Потом — результатом.","tags":["Плавание","Дети","Спорт"],"badge":"МС России · Заслуженный тренер УР","classes":["Детское плавание 7–12 лет","Детское плавание 8–10 лет"]},"sergey":{"name":"Сергей В.","role":"Детское плавание","initials":"СВ","bio":"Тренер детских групп плавания в Урбан-2. Учит держаться на воде, правильно дышать и не бояться глубины. Работает с группами 5–6, 7–8 и 8–12 лет.","quote":"Первый самостоятельный заплыв — как первый шаг. Его помнят навсегда.","tags":["Плавание","Дети","Старт"],"badge":"","classes":["Детское плавание 5–6 лет","Детское плавание 7–8 лет","Детское плавание 8–12 лет"]},"tanzilya":{"name":"Танзиля К.","role":"Хатха-йога · сайкл","initials":"ТК","bio":"Баланс между нагрузкой и восстановлением: сайкл для кардио, хатха-йога для гибкости, дыхания и спокойствия. Ведёт занятия в Урбан-2.","quote":"Сначала дыхание. Потом движение. Потом результат.","tags":["Йога","Сайкл","Баланс"],"badge":"","classes":["Хатха-йога","Сайкл"]},"mamedov":{"name":"Мамедов Т.","role":"Бокс","initials":"МТ","bio":"Техника ударов, работа в парах, функциональная подготовка бойца. Группы для взрослых в Урбан-2 — от первых перчаток до уверенного спарринга.","quote":"Бокс — это не драка. Это контроль над собственным телом.","tags":["Бокс","Техника","Функционал"],"badge":"","classes":["Бокс"]},"martyanova":{"name":"Мартьянова М.","role":"Джампинг · кардио","initials":"ММ","bio":"Прыжковые тренировки на мини-батутах: яркое кардио под музыку и заряд энергии на весь день. Ведёт взрослые и детские группы.","quote":"Когда прыгаешь под музыку, тренировка перестаёт быть работой.","tags":["Джампинг","Кардио","Дети"],"badge":"","classes":["Джампинг","Джампинг для детей"]},"dementeva":{"name":"Дементьева А.","role":"Baby Dance · дети","initials":"ДА","bio":"Мягкое знакомство малышей с музыкой и движением: ритм, координация, первые маленькие выступления. Группы от 1,5 до 5 лет.","quote":"Ребёнку не нужно уметь танцевать. Ему нужно разрешить двигаться.","tags":["Дети","Танец","Ритм"],"badge":"","classes":["Baby Dance 1,5–2,3","Baby Dance 2,4–3","Baby Dance 3–5"]},"brylyakov":{"name":"Станислав Брыляков","role":"Детский фитнес","initials":"СБ","bio":"Игровые тренировки для детей: сила, ловкость и привычка двигаться с удовольствием. Без скучных упражнений и давления.","quote":"Дети должны уходить с тренировки уставшими и счастливыми.","tags":["Дети","Сила","Игра"],"badge":"","classes":["Детский фитнес"]},"dokuchaeva":{"name":"Юлия Докучаева","role":"Детский функционал · растяжка","initials":"ЮД","bio":"Комбинирует функционал и растяжку в формате, который понятен детям. Работает с осанкой, координацией и гибкостью.","quote":"Хорошая привычка формируется в детстве — и остаётся на всю жизнь.","tags":["Дети","Функционал","Растяжка"],"badge":"","classes":["Детский функциональный тренинг + растяжка 5+"]},"shulyatyeva":{"name":"Елена Шулятьева","role":"Мягкий фитнес · пилатес","initials":"ЕШ","bio":"Мягкий фитнес и пилатес для тех, кому нужна бережная нагрузка. Внимание к спине, дыханию и качеству движения.","quote":"Меньше — не значит слабее. Часто это точнее.","tags":["Пилатес","Мягкая нагрузка","Спина"],"badge":"","classes":["Мягкий фитнес","Пилатес"]},"suslov":{"name":"Николай Суслов","role":"Пауэрлифтинг","initials":"НС","bio":"Тренер по пауэрлифтингу. Готовит спортсменов к соревнованиям, ставит технику приседа, жима и тяги. Работает с теми, кто хочет не просто «подкачаться», а расти в цифрах.","quote":"Прогресс любит терпение и технику. Всё остальное — детали.","tags":["Пауэрлифтинг","Сила","Соревнования"],"badge":"Тренер федерации","classes":["Пауэрлифтинг","Персональные тренировки"]},"myshkin":{"name":"Иван Мышкин","role":"Пауэрлифтинг · силовая подготовка","initials":"ИМ","bio":"Тренер и действующий спортсмен, призёр чемпионата ПФО по пауэрлифтингу. Помогает совмещать прогресс в зале и жизнь, готовит к стартам.","quote":"На пьедестал поднимаются не только мышцы. Там ещё характер.","tags":["Пауэрлифтинг","Сила","Спорт"],"badge":"Призёр ЧПФО","classes":["Пауэрлифтинг","Силовая тренировка"]},"shalygin":{"name":"Антон Шалыгин","role":"Авторский проект · силовая выносливость","initials":"АШ","bio":"Ведёт авторские проекты в Урбан-2. Круговые и силовые форматы для тех, кто хочет выйти на новый уровень и проверить себя.","quote":"Иногда нужно просто дойти до последнего подхода.","tags":["Сила","Выносливость","Проект"],"badge":"Автор проекта","classes":["Проект с Антоном Шалыгиным","«Железные люди»"]},"andrey":{"name":"Андрей Ш.","role":"«Железные люди» · силовая работа","initials":"АШ","bio":"Тренер проекта «Железные люди». База, техника и постепенная прогрессия без гонки за весами. Подходит тем, кто начинает силовой путь.","quote":"Сначала база. Потом вес. Никогда наоборот.","tags":["Сила","Техника","Проект"],"badge":"","classes":["«Железные люди»"]},"angela":{"name":"Анжела","role":"Парение · медитация","initials":"А","bio":"Проводит парения и медитативные сессии в рамках wellness-проектов Urban Gym. Восстановление после нагрузок, тишина для головы и забота о теле.","quote":"Иногда лучшая тренировка — это остановиться.","tags":["Wellness","Восстановление","Медитация"],"badge":"Wellness-проекты","classes":["Парение и медитация"]},"darya":{"name":"Дарья Д.","role":"Женское здоровье","initials":"ДД","bio":"Ведёт направление «Женское здоровье» в Урбан-2. Бережная работа с кором, дыханием и телом с учётом женской физиологии.","quote":"Забота о себе — это не роскошь, а база.","tags":["Женское здоровье","Мягкая нагрузка","Кор"],"badge":"","classes":["Женское здоровье"]},"kuprich":{"name":"Артём Куприч","role":"«студентКА» · функционал","initials":"АК","bio":"Соавтор проекта «студентКА». Отвечает за функциональную часть и общую физическую форму участников. Помогает сделать спорт частью учебной недели.","quote":"Учёба не отменяет тело. Тело помогает учиться.","tags":["Проект","Функционал","Студенты"],"badge":"Автор проекта","classes":["«студентКА»","Функционал"]},"kasimov":{"name":"Василь Касимов","role":"«студентКА» · силовая подготовка","initials":"ВК","bio":"Тренер проекта «студентКА». Помогает школьникам и студентам начать тренироваться, дойти до первого результата и не бросить.","quote":"Первый шаг — самый тяжёлый. Дальше становится интересно.","tags":["Проект","Сила","Студенты"],"badge":"Автор проекта","classes":["«студентКА»","Силовая тренировка"]}}</script>
+<script type="application/json" id="schedule-data">{"one":{"club":"one","label":"Урбан-1 · Первомайская, 1","days":[{"id":"mon","label":"Пн","date":"23.11","items":[{"time":"10:00","title":"Растяжка и здоровые суставы","trainer":"Ксения Иванова","room":"Зал 1"},{"time":"19:00","title":"Lower body & Stretching","trainer":"Ксения Иванова","room":"Зал 1"},{"time":"19:30","title":"Каратэ 4+","trainer":"Николай Рылов","room":"Зал 3"},{"time":"19:45","title":"Пилатес","trainer":"Наталия Адаева","room":"Зал 2"}]},{"id":"tue","label":"Вт","date":"24.11","items":[{"time":"18:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал 1"},{"time":"19:00","title":"Детский фитнес","trainer":"Станислав Брыляков","room":"Зал 2"},{"time":"19:45","title":"Функционал","trainer":"Наталия Адаева","room":"Зал 1"}]},{"id":"wed","label":"Ср","date":"25.11","items":[{"time":"09:00","title":"Силовая тренировка","trainer":"Екатерина Байкова","room":"Зал 2"},{"time":"10:00","title":"Растяжка и здоровые суставы","trainer":"Ксения Иванова","room":"Зал 1"},{"time":"19:30","title":"Каратэ 4+","trainer":"Николай Рылов","room":"Зал 3"},{"time":"19:45","title":"Степ","trainer":"Наталия Адаева","room":"Зал 1"}]},{"id":"thu","label":"Чт","date":"26.11","items":[{"time":"18:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал 1"},{"time":"19:00","title":"Детский фитнес","trainer":"Станислав Брыляков","room":"Зал 2"},{"time":"19:15","title":"Functional Training","trainer":"Мария Оглезнева","room":"Зал 1"},{"time":"19:45","title":"Пилатес","trainer":"Наталия Адаева","room":"Зал 2"}]},{"id":"fri","label":"Пт","date":"27.11","items":[{"time":"09:00","title":"Силовая тренировка","trainer":"Екатерина Байкова","room":"Зал 2"},{"time":"19:45","title":"Силовая аэробика","trainer":"Наталия Адаева","room":"Зал 1"}]},{"id":"sat","label":"Сб","date":"28.11","items":[]},{"id":"sun","label":"Вс","date":"29.11","items":[{"time":"11:00","title":"Степ + функционал + растяжка","trainer":"Наталия Адаева","room":"Зал 1"}]}]},"two":{"club":"two","label":"Урбан-2 · Сулимова, 88","days":[{"id":"mon","label":"Пн","date":"23.11","items":[{"time":"10:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"},{"time":"11:00","title":"Мягкий фитнес","trainer":"Елена Шулятьева","room":"Зал"},{"time":"11:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал"},{"time":"16:00","title":"Детское плавание 7–8 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:00","title":"Детское плавание 5–6 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Детское плавание 8–12 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Джампинг для детей","trainer":"Мартьянова М.","room":"Зал"},{"time":"18:00","title":"Baby Dance 1,5–2,3","trainer":"Дементьева А.","room":"Зал"},{"time":"18:30","title":"Baby Dance 2,4–3","trainer":"Дементьева А.","room":"Зал"},{"time":"19:00","title":"Baby Dance 3–5","trainer":"Дементьева А.","room":"Зал"},{"time":"18:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"19:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:50","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"}]},{"id":"tue","label":"Вт","date":"24.11","items":[{"time":"16:00","title":"Детское плавание 8–10 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"18:00","title":"Проект «Железные люди»","trainer":"Андрей Ш.","room":"Зал"},{"time":"18:00","title":"Детский функционал + растяжка 5+","trainer":"Юлия Докучаева","room":"Зал"},{"time":"18:00","title":"Джампинг","trainer":"Мартьянова М.","room":"Зал"},{"time":"19:15","title":"Functional Training","trainer":"Мария Оглезнева","room":"Зал"},{"time":"19:30","title":"Каратэ 7+","trainer":"Николай Рылов","room":"Зал"},{"time":"20:40","title":"Бокс","trainer":"Мамедов Т.","room":"Зал"},{"time":"19:00","title":"Раннее плавание 3,5–7 лет","trainer":"Сергей В.","room":"Малый бассейн"}]},{"id":"wed","label":"Ср","date":"25.11","items":[{"time":"09:00","title":"Детское плавание 8–12 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"16:00","title":"Детское плавание 7–8 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:00","title":"Детское плавание 5–6 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:30","title":"Сайкл","trainer":"Танзиля К.","room":"Зал"},{"time":"18:00","title":"Детское плавание 8–12 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Baby Dance 1,5–2,3","trainer":"Дементьева А.","room":"Зал"},{"time":"18:30","title":"Baby Dance 2,4–3","trainer":"Дементьева А.","room":"Зал"},{"time":"19:00","title":"Baby Dance 3–5","trainer":"Дементьева А.","room":"Зал"},{"time":"18:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"18:30","title":"Хатха-йога","trainer":"Танзиля К.","room":"Зал"},{"time":"19:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"}]},{"id":"thu","label":"Чт","date":"26.11","items":[{"time":"11:00","title":"Мягкий фитнес","trainer":"Елена Шулятьева","room":"Зал"},{"time":"16:00","title":"Детское плавание 8–10 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"18:00","title":"Джампинг","trainer":"Мартьянова М.","room":"Зал"},{"time":"18:00","title":"Детский функционал + растяжка 5+","trainer":"Юлия Докучаева","room":"Зал"},{"time":"19:30","title":"Каратэ 7+","trainer":"Николай Рылов","room":"Зал"},{"time":"20:40","title":"Бокс","trainer":"Мамедов Т.","room":"Зал"},{"time":"18:00","title":"Раннее плавание 3,5–7 лет","trainer":"Сергей В.","room":"Малый бассейн"}]},{"id":"fri","label":"Пт","date":"27.11","items":[{"time":"09:00","title":"Детское плавание 8–12 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"10:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"},{"time":"11:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал"},{"time":"16:00","title":"Детское плавание 7–8 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:00","title":"Детское плавание 5–6 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:30","title":"Сайкл","trainer":"Танзиля К.","room":"Зал"},{"time":"18:00","title":"Детское плавание 8–12 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"18:30","title":"Хатха-йога","trainer":"Танзиля К.","room":"Зал"},{"time":"19:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"}]},{"id":"sat","label":"Сб","date":"28.11","items":[{"time":"10:00","title":"Сайкл + растяжка","trainer":"Лариса Микрюкова","room":"Зал"},{"time":"10:00","title":"Пилатес","trainer":"Елена Шулятьева","room":"Зал"},{"time":"12:00","title":"Женское здоровье","trainer":"Дарья Д.","room":"Зал"},{"time":"20:00","title":"Бокс","trainer":"Мамедов Т.","room":"Зал"}]},{"id":"sun","label":"Вс","date":"29.11","items":[]}]}}</script>
+<script src="app.js"></script>
+</body>
+</html>

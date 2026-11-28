@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>shoot</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0b0b; }
+    iframe { display: block; width: 100vw; height: 100vh; border: 0; }
+  </style>
+</head>
+<body>
+  <iframe id="frame" title="preview"></iframe>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const frame = document.getElementById("frame");
+    const url = params.get("u") || "/one/";
+    const element = params.get("el");
+    const y = Number(params.get("y") || 0);
+    const width = params.get("w");
+    const height = params.get("h");
+
+    if (width) {
+      document.documentElement.style.width = width + "px";
+      document.body.style.width = width + "px";
+      frame.style.width = width + "px";
+    }
+    if (height) {
+      document.documentElement.style.height = height + "px";
+      document.body.style.height = height + "px";
+      frame.style.height = height + "px";
+    }
+
+    frame.addEventListener("load", () => {
+      try {
+        const win = frame.contentWindow;
+        const doc = frame.contentDocument;
+        if (element && doc.getElementById(element)) {
+          const target = doc.getElementById(element);
+          const top = target.getBoundingClientRect().top + win.scrollY - 92;
+          win.scrollTo(0, Math.max(0, top));
+        } else if (y) {
+          win.scrollTo(0, y);
+        }
+      } catch (error) {
+        document.title = "shoot error: " + error.message;
+      }
+    });
+
+    frame.src = url;
+  </script>
+</body>
+</html>

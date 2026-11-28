@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание групповых занятий — Urban Gym | Глазов</title>
+  <meta name="description" content="Расписание групповых занятий Urban Gym на неделю для двух клубов: Первомайская, 1 и Сулимова, 88. Выбери клуб и день.">
+  <meta name="theme-color" content="#f3f0e7">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Расписание групповых занятий — Urban Gym | Глазов">
+  <meta property="og:description" content="Расписание групповых занятий Urban Gym на неделю для двух клубов: Первомайская, 1 и Сулимова, 88. Выбери клуб и день.">
+  <meta property="og:image" content="../assets/img/gym2.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top" class="page-multi">
+  <a class="m-skip" href="#main">К содержанию</a>
+  <header class="m-header" id="mHeader">
+  <div class="m-topline">
+    <div class="m-container m-topline-inner">
+      <span>Глазов · Удмуртская Республика</span>
+      <div class="m-topline-links">
+        <a href="tel:+79935284619">+7 (993) 528-46-19</a>
+        <span class="m-dot"></span>
+        <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">ВКонтакте ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="m-container m-header-inner">
+    <a class="m-logo" href="index.html" aria-label="Urban Gym — на главную">
+      <span class="m-logo-mark">UG</span>
+      <span class="m-logo-text">URBAN<br><b>GYM</b></span>
+    </a>
+    <nav class="m-nav" id="mNav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a><a href="classes.html">Направления</a><a href="trainers.html">Тренеры</a><a href="schedule.html" class="is-active" aria-current="page">Расписание</a><a href="prices.html">Цены</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="m-header-actions">
+      <a class="m-header-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+      <a class="m-btn m-btn--dark m-btn--sm" href="contacts.html#form">Записаться</a>
+      <button class="m-burger" id="mBurger" type="button" aria-label="Открыть меню" aria-controls="mNav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main id="main">
+    <section class="m-pagehero">
+    <div class="m-container">
+      <nav class="m-crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><span>Расписание</span></nav>
+      <div class="m-pagehero-grid">
+        <h1>РАСПИСАНИЕ</h1>
+        <div class="m-pagehero-side">
+          <p>Групповые занятия на 23–29 ноября для двух клубов. Выбери клуб и день. Предварительная запись обязательна: приложение fitness365 или телефон клуба.</p>
+          <p class="m-pagehero-note">Расписание может меняться · уточняйте у администратора</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    <section class="m-section m-schedule-page">
+      <div class="m-container">
+        <div class="m-schedule-board">
+          <div class="m-club-switch" id="clubSwitch" role="tablist" aria-label="Выбор клуба">
+            <button type="button" class="is-active" data-club="one" role="tab" aria-selected="true">
+              <span>01</span><b>Урбан-1</b><small>Первомайская, 1</small>
+            </button>
+            <button type="button" data-club="two" role="tab" aria-selected="false">
+              <span>02</span><b>Урбан-2</b><small>Сулимова, 88 · бассейн</small>
+            </button>
+          </div>
+          <div class="m-day-switch" id="daySwitch" role="tablist" aria-label="Выбор дня"></div>
+          <div class="m-schedule-list" id="scheduleList" aria-live="polite"></div>
+          <div class="m-schedule-legend">
+            <span><i class="m-legend-dot"></i> Зал 1, 2, 3 — групповые залы</span>
+            <span><i class="m-legend-dot"></i> Бассейн — большой / малый</span>
+            <span><i class="m-legend-dot"></i> Запись заранее обязательна</span>
+          </div>
+        </div>
+        <div class="m-schedule-steps">
+          <h2>Как записаться</h2>
+          <div class="m-steps-grid">
+            <div><span>01</span><h3>Выбери занятие</h3><p>В расписании или через администратора. Для бассейна нужна справка.</p></div>
+            <div><span>02</span><h3>Забронируй место</h3><p>Позвони в клуб, напиши во ВКонтакте или открой приложение fitness365.</p></div>
+            <div><span>03</span><h3>Приходи за 10 минут</h3><p>Возьми форму, воду и хорошее настроение. Остальное — в зале.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="m-cta">
+  <div class="m-container m-cta-inner">
+    <div class="m-cta-copy">
+      <p class="m-section-label"><span>07</span> Первый шаг</p>
+      <h2>Приходи.<br><em>Дальше — наша работа.</em></h2>
+    </div>
+    <div class="m-cta-actions">
+      <a class="m-btn m-btn--yellow" href="contacts.html#form">Записаться <span>↗</span></a>
+      <a class="m-cta-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+      <p>Урбан-1: 8:00–23:00 · Урбан-2: 7:00–23:00 · Сб–Вс: 8:00–22:00</p>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="m-footer">
+  <div class="m-container m-footer-top">
+    <div class="m-footer-brand">
+      <a class="m-logo m-logo--footer" href="index.html" aria-label="Urban Gym — на главную">
+        <span class="m-logo-mark">UG</span>
+        <span class="m-logo-text">URBAN<br><b>GYM</b></span>
+      </a>
+      <p>Спортивный клуб «Урбан Джим».<br>Два клуба в Глазове: Первомайская, 1 и Сулимова, 88.</p>
+      <div class="m-social">
+        <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">ВКонтакте ↗</a>
+        <a href="https://wa.me/79935284619" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+    </div>
+    <nav class="m-footer-nav" aria-label="Навигация в подвале">
+      <span>Разделы</span>
+      <a href="index.html">Главная</a><a href="classes.html">Направления</a><a href="trainers.html">Тренеры</a><a href="schedule.html">Расписание</a><a href="prices.html">Цены</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="m-footer-contacts">
+      <span>Клубы</span>
+      <a href="tel:+79935284619">Урбан-1 · +7 (993) 528-46-19</a>
+      <a href="tel:+79962181294">Урбан-2 · 8 (996) 218-12-94</a>
+      <p>Урбан-1: 8:00–23:00<br>Урбан-2: 7:00–23:00<br>Сб–Вс: 8:00–22:00</p>
+    </div>
+    <div class="m-footer-concept">
+      <span>Концепт</span>
+      <p>Многостраничный вариант сайта. Второй вариант — одностраничный.</p>
+      <a class="m-footer-link" href="../one/index.html">Смотреть вариант 01 <b>↗</b></a>
+      <a class="m-footer-link m-footer-link--muted" href="../index.html">Все концепты</a>
+    </div>
+  </div>
+  <div class="m-container m-footer-bottom">
+    <span>© 2026 Urban Gym · Глазов</span>
+    <span>Не является публичной офертой</span>
+    <a href="#top">Наверх ↑</a>
+  </div>
+</footer>
+  <a class="m-variant-pill" href="../one/index.html"><span>Вариант 01</span> One-page <b>↗</b></a>
+  
+  <script type="application/json" id="schedule-data">{"one":{"club":"one","label":"Урбан-1 · Первомайская, 1","days":[{"id":"mon","label":"Пн","date":"23.11","items":[{"time":"10:00","title":"Растяжка и здоровые суставы","trainer":"Ксения Иванова","room":"Зал 1"},{"time":"19:00","title":"Lower body & Stretching","trainer":"Ксения Иванова","room":"Зал 1"},{"time":"19:30","title":"Каратэ 4+","trainer":"Николай Рылов","room":"Зал 3"},{"time":"19:45","title":"Пилатес","trainer":"Наталия Адаева","room":"Зал 2"}]},{"id":"tue","label":"Вт","date":"24.11","items":[{"time":"18:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал 1"},{"time":"19:00","title":"Детский фитнес","trainer":"Станислав Брыляков","room":"Зал 2"},{"time":"19:45","title":"Функционал","trainer":"Наталия Адаева","room":"Зал 1"}]},{"id":"wed","label":"Ср","date":"25.11","items":[{"time":"09:00","title":"Силовая тренировка","trainer":"Екатерина Байкова","room":"Зал 2"},{"time":"10:00","title":"Растяжка и здоровые суставы","trainer":"Ксения Иванова","room":"Зал 1"},{"time":"19:30","title":"Каратэ 4+","trainer":"Николай Рылов","room":"Зал 3"},{"time":"19:45","title":"Степ","trainer":"Наталия Адаева","room":"Зал 1"}]},{"id":"thu","label":"Чт","date":"26.11","items":[{"time":"18:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал 1"},{"time":"19:00","title":"Детский фитнес","trainer":"Станислав Брыляков","room":"Зал 2"},{"time":"19:15","title":"Functional Training","trainer":"Мария Оглезнева","room":"Зал 1"},{"time":"19:45","title":"Пилатес","trainer":"Наталия Адаева","room":"Зал 2"}]},{"id":"fri","label":"Пт","date":"27.11","items":[{"time":"09:00","title":"Силовая тренировка","trainer":"Екатерина Байкова","room":"Зал 2"},{"time":"19:45","title":"Силовая аэробика","trainer":"Наталия Адаева","room":"Зал 1"}]},{"id":"sat","label":"Сб","date":"28.11","items":[]},{"id":"sun","label":"Вс","date":"29.11","items":[{"time":"11:00","title":"Степ + функционал + растяжка","trainer":"Наталия Адаева","room":"Зал 1"}]}]},"two":{"club":"two","label":"Урбан-2 · Сулимова, 88","days":[{"id":"mon","label":"Пн","date":"23.11","items":[{"time":"10:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"},{"time":"11:00","title":"Мягкий фитнес","trainer":"Елена Шулятьева","room":"Зал"},{"time":"11:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал"},{"time":"16:00","title":"Детское плавание 7–8 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:00","title":"Детское плавание 5–6 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Детское плавание 8–12 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Джампинг для детей","trainer":"Мартьянова М.","room":"Зал"},{"time":"18:00","title":"Baby Dance 1,5–2,3","trainer":"Дементьева А.","room":"Зал"},{"time":"18:30","title":"Baby Dance 2,4–3","trainer":"Дементьева А.","room":"Зал"},{"time":"19:00","title":"Baby Dance 3–5","trainer":"Дементьева А.","room":"Зал"},{"time":"18:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"19:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:50","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"}]},{"id":"tue","label":"Вт","date":"24.11","items":[{"time":"16:00","title":"Детское плавание 8–10 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"18:00","title":"Проект «Железные люди»","trainer":"Андрей Ш.","room":"Зал"},{"time":"18:00","title":"Детский функционал + растяжка 5+","trainer":"Юлия Докучаева","room":"Зал"},{"time":"18:00","title":"Джампинг","trainer":"Мартьянова М.","room":"Зал"},{"time":"19:15","title":"Functional Training","trainer":"Мария Оглезнева","room":"Зал"},{"time":"19:30","title":"Каратэ 7+","trainer":"Николай Рылов","room":"Зал"},{"time":"20:40","title":"Бокс","trainer":"Мамедов Т.","room":"Зал"},{"time":"19:00","title":"Раннее плавание 3,5–7 лет","trainer":"Сергей В.","room":"Малый бассейн"}]},{"id":"wed","label":"Ср","date":"25.11","items":[{"time":"09:00","title":"Детское плавание 8–12 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"16:00","title":"Детское плавание 7–8 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:00","title":"Детское плавание 5–6 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:30","title":"Сайкл","trainer":"Танзиля К.","room":"Зал"},{"time":"18:00","title":"Детское плавание 8–12 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Baby Dance 1,5–2,3","trainer":"Дементьева А.","room":"Зал"},{"time":"18:30","title":"Baby Dance 2,4–3","trainer":"Дементьева А.","room":"Зал"},{"time":"19:00","title":"Baby Dance 3–5","trainer":"Дементьева А.","room":"Зал"},{"time":"18:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"18:30","title":"Хатха-йога","trainer":"Танзиля К.","room":"Зал"},{"time":"19:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"}]},{"id":"thu","label":"Чт","date":"26.11","items":[{"time":"11:00","title":"Мягкий фитнес","trainer":"Елена Шулятьева","room":"Зал"},{"time":"16:00","title":"Детское плавание 8–10 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"18:00","title":"Джампинг","trainer":"Мартьянова М.","room":"Зал"},{"time":"18:00","title":"Детский функционал + растяжка 5+","trainer":"Юлия Докучаева","room":"Зал"},{"time":"19:30","title":"Каратэ 7+","trainer":"Николай Рылов","room":"Зал"},{"time":"20:40","title":"Бокс","trainer":"Мамедов Т.","room":"Зал"},{"time":"18:00","title":"Раннее плавание 3,5–7 лет","trainer":"Сергей В.","room":"Малый бассейн"}]},{"id":"fri","label":"Пт","date":"27.11","items":[{"time":"09:00","title":"Детское плавание 8–12 лет","trainer":"Дмитрий Исаков","room":"Бассейн"},{"time":"10:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"},{"time":"11:00","title":"Пилатес","trainer":"Лариса Микрюкова","room":"Зал"},{"time":"16:00","title":"Детское плавание 7–8 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:00","title":"Детское плавание 5–6 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"17:30","title":"Сайкл","trainer":"Танзиля К.","room":"Зал"},{"time":"18:00","title":"Детское плавание 8–12 лет","trainer":"Сергей В.","room":"Бассейн"},{"time":"18:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"18:30","title":"Хатха-йога","trainer":"Танзиля К.","room":"Зал"},{"time":"19:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Проект с Антоном Шалыгиным","trainer":"Антон Шалыгин","room":"Зал"},{"time":"20:00","title":"Аквафитнес","trainer":"Лариса Микрюкова","room":"Бассейн"}]},{"id":"sat","label":"Сб","date":"28.11","items":[{"time":"10:00","title":"Сайкл + растяжка","trainer":"Лариса Микрюкова","room":"Зал"},{"time":"10:00","title":"Пилатес","trainer":"Елена Шулятьева","room":"Зал"},{"time":"12:00","title":"Женское здоровье","trainer":"Дарья Д.","room":"Зал"},{"time":"20:00","title":"Бокс","trainer":"Мамедов Т.","room":"Зал"}]},{"id":"sun","label":"Вс","date":"29.11","items":[]}]}}</script>
+<script src="app.js"></script>
+</body>
+</html>
