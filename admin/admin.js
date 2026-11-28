@@ -502,7 +502,7 @@
       )
       .join("");
     return `<div class="club-admin-grid">${cards}</div>
-      <div class="note">Фото клуба меняется в карточке. Телефон и WhatsApp используются в контактах и ссылках.</div>`;
+      <div class="note">Телефон используется в контактах. Получатели WhatsApp для форм настраиваются в разделе «Заявки».</div>`;
   }
 
   /* ---------- leads ---------- */
@@ -576,7 +576,7 @@
               ${settingField("Юридическое название", "legalName", site.legalName)}
               ${settingField("Город", "city", site.city)}
               ${settingField("Ссылка ВКонтакте", "vk", site.vk)}
-              ${settingField("WhatsApp по умолчанию (цифры)", "whatsapp", site.whatsapp)}
+              ${settingField("WhatsApp для ссылки в подвале (цифры)", "whatsapp", site.whatsapp)}
               ${settingField("Неделя расписания", "scheduleWeek", site.scheduleWeek)}
               ${settingField("Дисклеймер в подвале", "footerNote", site.footerNote, { full: true })}
             </div>
@@ -852,7 +852,6 @@
       { key: "city", label: "Город", type: "text" },
       { key: "phone", label: "Телефон", type: "text" },
       { key: "phoneHref", label: "Телефон для ссылки", type: "text", placeholder: "+79935284619" },
-      { key: "whatsapp", label: "WhatsApp клуба (цифры)", type: "text", placeholder: "79935284619" },
       { key: "features", label: "Что есть (через запятую)", type: "csv", full: true },
       { key: "hours", label: "График (по одной строке)", type: "lines", full: true, rows: 3 },
       { key: "map", label: "Ссылка на карту", type: "text", full: true }
