@@ -150,6 +150,7 @@
   if (modal && trainerDataScript) {
     const data = JSON.parse(trainerDataScript.textContent);
     const el = {
+      photo: document.getElementById("modalPhoto"),
       initials: document.getElementById("modalInitials"),
       badge: document.getElementById("modalBadge"),
       quote: document.getElementById("modalQuote"),
@@ -160,11 +161,59 @@
       classes: document.getElementById("modalClasses")
     };
     let lastFocus = null;
+    const visual = modal.querySelector(".modal-visual");
+
+    const detectTone = (image) => {
+      if (!visual || !image) return;
+      const compute = () => {
+        try {
+          const canvas = document.createElement("canvas");
+          canvas.width = 24;
+          canvas.height = 24;
+          const context = canvas.getContext("2d", { willReadFrequently: true });
+          context.drawImage(image, 0, 0, 24, 24);
+          const pixels = context.getImageData(0, 0, 24, 24).data;
+          let sum = 0;
+          let count = 0;
+          for (let i = 0; i < pixels.length; i += 4) {
+            if (pixels[i + 3] < 32) continue;
+            sum += (0.2126 * pixels[i] + 0.7152 * pixels[i + 1] + 0.0722 * pixels[i + 2]) / 255;
+            count += 1;
+          }
+          visual.dataset.tone = count && sum / count > 0.56 ? "light" : "dark";
+        } catch (error) {
+          visual.dataset.tone = "dark";
+        }
+      };
+      image.onerror = () => {
+        visual.dataset.tone = "dark";
+      };
+      if (image.complete && image.naturalWidth) compute();
+      else image.onload = compute;
+    };
 
     const open = (id) => {
       const trainer = data[id];
       if (!trainer) return;
       lastFocus = document.activeElement;
+      if (trainer.photo) {
+        el.photo.src = /^(https?:|data:)/.test(trainer.photo) ? trainer.photo : `../assets/img/${trainer.photo}`;
+        el.photo.alt = trainer.name;
+        el.photo.style.display = "block";
+        el.initials.style.display = "none";
+        if (visual) visual.classList.add("has-photo");
+        detectTone(el.photo);
+      } else {
+        el.photo.style.display = "none";
+        el.photo.removeAttribute("src");
+        el.photo.alt = "";
+        el.photo.onload = null;
+        if (visual) {
+          visual.classList.remove("has-photo");
+          visual.removeAttribute("data-tone");
+        }
+        el.initials.style.display = "";
+      }
       el.initials.textContent = trainer.initials;
       el.badge.textContent = trainer.badge || "";
       el.quote.textContent = trainer.quote ? `«${trainer.quote}»` : "";
@@ -286,8 +335,6 @@
 
   /* ---------- lead forms ---------- */
 
-  const waPhone = (clubName) => (clubName && /Урбан-2/.test(clubName) ? "79962181294" : "79935284619");
-
   document.querySelectorAll(".js-lead-form").forEach((form) => {
     form.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -298,12 +345,16 @@
 
       const data = new FormData(form);
       const clubField = data.get("club") || form.dataset.club || "Урбан-1";
-      const phone = waPhone(clubField);
+      const recipientSelect = form.elements.recipient;
+      const recipientOption = recipientSelect ? recipientSelect.selectedOptions[0] : null;
+      const recipientLabel = recipientOption ? recipientOption.textContent.trim() : "";
+      const phone = (recipientOption && recipientOption.dataset.wa) || form.dataset.wa || "79935284619";
       const lines = [
         "Заявка с сайта Urban Gym",
         `Имя: ${data.get("name") || ""}`,
         `Телефон: ${data.get("phone") || ""}`,
         `Клуб: ${clubField}`,
+        `Куда отправить: ${recipientLabel}`,
         `Интересует: ${data.get("goal") || "не указано"}`
       ];
       const message = data.get("message");

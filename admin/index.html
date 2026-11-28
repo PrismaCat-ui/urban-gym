@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Urban Gym — админка</title>
+  <meta name="theme-color" content="#151512">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <a class="side-logo" href="../index.html" target="_blank" rel="noopener">
+          <span class="side-mark">UG</span>
+          <span class="side-name">URBAN<br><b>GYM</b></span>
+        </a>
+        <button class="side-close" id="sideClose" type="button" aria-label="Закрыть меню">×</button>
+      </div>
+
+      <div class="conn-card" id="connCard">
+        <span class="conn-dot" id="connDot"></span>
+        <div>
+          <b id="connTitle">Демо-режим</b>
+          <small id="connSub">Изменения в браузере</small>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="sideNav" aria-label="Разделы админки">
+        <button type="button" data-section="dashboard"><span>01</span> Обзор</button>
+        <button type="button" data-section="trainers"><span>02</span> Тренеры <b id="navTrainers">0</b></button>
+        <button type="button" data-section="classes"><span>03</span> Направления <b id="navClasses">0</b></button>
+        <button type="button" data-section="schedule"><span>04</span> Расписание</button>
+        <button type="button" data-section="prices"><span>05</span> Цены</button>
+        <button type="button" data-section="clubs"><span>06</span> Клубы</button>
+        <button type="button" data-section="leads"><span>07</span> Заявки <b id="navLeads">0</b></button>
+        <button type="button" data-section="faq"><span>08</span> FAQ</button>
+        <button type="button" data-section="settings"><span>09</span> Настройки</button>
+      </nav>
+
+      <div class="side-foot">
+        <a href="../index.html" target="_blank" rel="noopener">Открыть сайт <span>↗</span></a>
+        <a href="../one/index.html" target="_blank" rel="noopener">One-page <span>↗</span></a>
+        <a href="../multi/index.html" target="_blank" rel="noopener">Multi-page <span>↗</span></a>
+        <button class="side-connect" id="openConnect" type="button">Подключить GitHub</button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Открыть меню">☰</button>
+        <div class="topbar-title">
+          <h1 id="pageTitle">Обзор</h1>
+          <p id="pageSubtitle">Управление контентом Urban Gym</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="dirty" id="dirtyBadge" hidden>● Черновик</span>
+          <a class="btn btn-ghost" href="../index.html" target="_blank" rel="noopener">Предпросмотр <span>↗</span></a>
+          <button class="btn btn-dark" id="publishBtn" type="button">Опубликовать <span>↗</span></button>
+        </div>
+      </header>
+
+      <div class="mode-banner" id="modeBanner" hidden></div>
+
+      <main class="view" id="view" aria-live="polite">
+        <div class="loading">Загружаю контент…</div>
+      </main>
+
+      <footer class="admin-footer">
+        <span>Urban Gym · админка</span>
+        <span>Публикация через GitHub · сайт обновляется 1–2 минуты</span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="modal" id="formModal" hidden>
+    <div class="modal-backdrop" data-close="formModal"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <header class="modal-head">
+        <div>
+          <span class="modal-eyebrow" id="formEyebrow">Запись</span>
+          <h2 id="formTitle">Редактирование</h2>
+        </div>
+        <button class="modal-close" type="button" data-close="formModal" aria-label="Закрыть">×</button>
+      </header>
+      <form id="entityForm">
+        <div class="form-body" id="formBody"></div>
+        <footer class="modal-foot">
+          <button class="btn btn-ghost" type="button" data-close="formModal">Отмена</button>
+          <button class="btn btn-dark" type="submit" id="formSubmit">Сохранить</button>
+        </footer>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="connectModal" hidden>
+    <div class="modal-backdrop" data-close="connectModal"></div>
+    <div class="modal-panel modal-panel--small" role="dialog" aria-modal="true" aria-labelledby="connectTitle">
+      <header class="modal-head">
+        <div>
+          <span class="modal-eyebrow">Публикация</span>
+          <h2 id="connectTitle">Подключить GitHub</h2>
+        </div>
+        <button class="modal-close" type="button" data-close="connectModal" aria-label="Закрыть">×</button>
+      </header>
+      <div class="connect-body">
+        <p>Без подключения правки сохраняются только в этом браузере. С токеном админка коммитит <code>content.json</code> и фото в репозиторий, а GitHub Actions пересобирает сайт.</p>
+        <div class="connect-fields">
+          <label class="field"><span>Владелец репозитория</span><input id="ghOwner" type="text" value="PrismaCat-ui" autocomplete="off"></label>
+          <label class="field"><span>Репозиторий</span><input id="ghRepo" type="text" value="urban-gym" autocomplete="off"></label>
+          <label class="field"><span>Ветка</span><input id="ghBranch" type="text" value="main" autocomplete="off"></label>
+          <label class="field"><span>Personal access token</span><input id="ghToken" type="password" placeholder="ghp_…" autocomplete="off"></label>
+        </div>
+        <p class="hint">Нужен classic token со scope <code>repo</code> или fine-grained token с правом <b>Contents: Read and write</b>. <a href="https://github.com/settings/tokens/new?scopes=repo&description=Urban%20Gym%20admin" target="_blank" rel="noopener">Создать токен ↗</a>. Токен хранится только в localStorage этого браузера.</p>
+        <div class="connect-actions">
+          <button class="btn btn-dark" id="connectSubmit" type="button">Проверить и подключить</button>
+          <button class="btn btn-ghost" id="connectDemo" type="button">Остаться в демо-режиме</button>
+        </div>
+        <p class="connect-error" id="connectError"></p>
+        <button class="disconnect" id="disconnectBtn" type="button" hidden>Отключить GitHub</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

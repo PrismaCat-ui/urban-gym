@@ -52,7 +52,8 @@ const trainerModalData = () => {
       quote: t.quote,
       tags: t.tags,
       badge: t.badge,
-      classes: t.classes
+      classes: t.classes,
+      photo: t.photo || ""
     };
   });
   return data;

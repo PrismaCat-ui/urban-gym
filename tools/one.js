@@ -1,6 +1,6 @@
 "use strict";
 
-const { trainers, classes, categories, plans, clubs, schedule } = require("./data");
+const { site, trainers, classes, categories, plans, extras, clubs, schedule } = require("./data");
 const {
   esc,
   initials,
@@ -11,7 +11,7 @@ const {
   trainerCount
 } = require("./shared");
 
-const asset = (name) => `../assets/img/${name}`;
+const asset = (name) => (/^(https?:|data:)/.test(name) ? name : `../assets/img/${name}`);
 
 const head = () => `<!doctype html>
 <html lang="ru">
@@ -47,7 +47,7 @@ const header = () => `<header class="header" id="header">
       <a href="#contacts">Контакты</a>
     </nav>
     <div class="header-actions">
-      <a class="header-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+      <a class="header-phone" href="tel:${clubs.one.phoneHref}">${esc(clubs.one.phone)}</a>
       <a class="btn btn-yellow btn-sm header-cta" href="#contacts">Записаться</a>
       <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false">
         <span></span><span></span>
@@ -64,13 +64,13 @@ const hero = () => `<section class="hero" aria-labelledby="hero-title">
   <div class="hero-stripes" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="container hero-inner">
     <div class="hero-copy">
-      <p class="hero-kicker"><span class="dot"></span> Глазов · 2 клуба · 7 дней в неделю</p>
+      <p class="hero-kicker"><span class="dot"></span> ${esc(site.heroOne.kicker)}</p>
       <h1 class="hero-title" id="hero-title">
-        <span class="hero-line">ТВОЙ ГОРОД.</span>
-        <span class="hero-line hero-line--outline">ТВОЯ</span>
-        <span class="hero-line hero-line--accent">ФОРМА.</span>
+        <span class="hero-line">${esc(site.heroOne.line1)}</span>
+        <span class="hero-line hero-line--outline">${esc(site.heroOne.line2)}</span>
+        <span class="hero-line hero-line--accent">${esc(site.heroOne.line3)}</span>
       </h1>
-      <p class="hero-lead">Железо, групповые, бассейн, единоборства и детские направления. Два клуба в Глазове, где тело становится сильнее, а голова — спокойнее.</p>
+      <p class="hero-lead">${esc(site.heroOne.lead)}</p>
       <div class="hero-actions">
         <a class="btn btn-yellow btn-lg" href="#contacts">Первая тренировка <span>↗</span></a>
         <a class="btn btn-ghost btn-lg" href="#directions">Смотреть направления</a>
@@ -142,9 +142,10 @@ const directions = () => {
 };
 
 const trainerCard = (t, index) => `<article class="trainer-card" data-trainer="${t.id}">
+  ${t.photo ? `<img class="trainer-photo" src="${asset(t.photo)}" alt="${esc(t.name)}" loading="lazy">` : ""}
   <div class="trainer-top">
     <span class="trainer-index">${String(index + 1).padStart(2, "0")}</span>
-    <span class="trainer-initials" aria-hidden="true">${esc(initials(t.name))}</span>
+    ${t.photo ? "" : `<span class="trainer-initials" aria-hidden="true">${esc(initials(t.name))}</span>`}
     ${t.badge ? `<span class="trainer-badge">${esc(t.badge)}</span>` : ""}
   </div>
   <div class="trainer-info">
@@ -185,7 +186,7 @@ const scheduleSection = () => `<section class="section schedule" id="schedule" a
       <p class="section-label section-label--dark"><span>03</span> Расписание</p>
       <div class="section-title-row">
         <h2 class="section-title section-title--light" id="schedule-title">НЕДЕЛЯ <em>В РИТМЕ</em></h2>
-        <p class="section-desc section-desc--light">Групповые занятия на 23–29 ноября. Выбери клуб и день. Запись обязательна — в приложении fitness365 или по телефону.</p>
+        <p class="section-desc section-desc--light">Групповые занятия на ${esc(site.scheduleWeek)}. Выбери клуб и день. Запись обязательна — в приложении fitness365 или по телефону.</p>
       </div>
     </div>
     <div class="schedule-shell">
@@ -204,7 +205,7 @@ const scheduleSection = () => `<section class="section schedule" id="schedule" a
       <div class="day-switch" id="daySwitch" role="tablist" aria-label="Выбор дня"></div>
       <div class="schedule-list" id="scheduleList" aria-live="polite"></div>
       <div class="schedule-foot">
-        <p>Расписание может меняться. Актуальные занятия и запись — в <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">сообществе ВКонтакте</a> и по телефону клуба.</p>
+        <p>Расписание может меняться. Актуальные занятия и запись — в <a href="${site.vk}" target="_blank" rel="noopener">сообществе ВКонтакте</a> и по телефону клуба.</p>
         <a class="btn btn-yellow btn-sm" href="#contacts">Записаться</a>
       </div>
     </div>
@@ -257,13 +258,8 @@ const pricesSection = () => {
     <a class="btn ${plan.featured ? "btn-dark" : "btn-outline"} btn-block" href="#contacts">Выбрать тариф</a>
   </article>`).join("");
 
-  const extraRows = [
-    ["Персональная тренировка", "1 600 ₽"],
-    ["Детское плавание · месяц", "3 200 ₽"],
-    ["Аквафитнес · 8 занятий", "3 600 ₽"],
-    ["Студенческий абонемент · месяц", "2 400 ₽"]
-  ]
-    .map(([name, price]) => `<li><span>${name}</span><b>${price}</b></li>`)
+  const extraRows = extras
+    .map((item) => `<li><span>${esc(item.name)}</span><b>${esc(item.price)}</b></li>`)
     .join("");
 
   return `<section class="section prices" id="prices" aria-labelledby="prices-title">
@@ -308,21 +304,49 @@ const gallery = () => {
   </section>`;
 };
 
-const contacts = () => `<section class="cta" id="contacts" aria-labelledby="cta-title">
+const contacts = () => {
+  const recipients =
+    Array.isArray(site.leadRecipients) && site.leadRecipients.length
+      ? site.leadRecipients
+      : [
+          { id: "urban-1", label: clubs.one.name, note: clubs.one.address, wa: clubs.one.whatsapp || "79935284619", default: true },
+          { id: "urban-2", label: clubs.two.name, note: clubs.two.address, wa: clubs.two.whatsapp || "79962181294", default: false }
+        ];
+
+  return `<section class="cta" id="contacts" aria-labelledby="cta-title">
   <div class="container cta-inner">
     <div class="cta-copy">
       <p class="section-label"><span>07</span> Запись</p>
       <h2 id="cta-title">ПЕРВЫЙ ШАГ<br><em>ЗА ТОБОЙ.</em></h2>
       <p>Оставь имя и телефон — откроется WhatsApp с готовым сообщением. Или позвони напрямую: подскажем клуб, направление и время.</p>
       <div class="cta-contacts">
-        <a href="tel:+79935284619"><span>Урбан-1</span>+7 (993) 528-46-19</a>
-        <a href="tel:+79962181294"><span>Урбан-2</span>8 (996) 218-12-94</a>
+        <a href="tel:${clubs.one.phoneHref}"><span>${esc(clubs.one.name)}</span>${esc(clubs.one.phone)}</a>
+        <a href="tel:${clubs.two.phoneHref}"><span>${esc(clubs.two.name)}</span>${esc(clubs.two.phone)}</a>
       </div>
     </div>
-    <form class="lead-form js-lead-form" data-club="Урбан-1" novalidate>
+    <form class="lead-form js-lead-form" data-club="${esc(clubs.one.name)}" data-wa="${esc(clubs.one.whatsapp)}" novalidate>
       <div class="form-row">
         <label class="field"><span>Как тебя зовут</span><input type="text" name="name" autocomplete="name" placeholder="Имя" required></label>
         <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      </div>
+      <div class="form-row">
+        <label class="field"><span>Клуб</span>
+          <select name="club">
+            <option value="${esc(clubs.one.name)}" selected>${esc(clubs.one.name)} · ${esc(clubs.one.address)}</option>
+            <option value="${esc(clubs.two.name)}">${esc(clubs.two.name)} · ${esc(clubs.two.address)}</option>
+            <option value="Пока не выбрал">Пока не выбрал</option>
+          </select>
+        </label>
+        <label class="field"><span>Куда отправить</span>
+          <select name="recipient">
+            ${recipients
+              .map(
+                (recipient) =>
+                  `<option value="${esc(recipient.id)}" data-wa="${esc(recipient.wa)}"${recipient.default ? " selected" : ""}>${esc(recipient.label)}${recipient.note ? ` · ${esc(recipient.note)}` : ""}</option>`
+              )
+              .join("")}
+          </select>
+        </label>
       </div>
       <label class="field"><span>Что интересует</span>
         <select name="goal">
@@ -340,15 +364,16 @@ const contacts = () => `<section class="cta" id="contacts" aria-labelledby="cta-
     </form>
   </div>
 </section>`;
+};
 
 const footer = () => `<footer class="footer">
   <div class="container footer-top">
     <div class="footer-brand">
       <a class="logo logo--footer" href="#top" aria-label="Urban Gym — наверх"><span class="logo-urban">URBAN</span><span class="logo-gym">GYM</span></a>
-      <p>Спортивный клуб «Урбан Джим».<br>Глазов, Удмуртская Республика.</p>
+      <p>${esc(site.legalName)}.<br>${esc(site.city)}, Удмуртская Республика.</p>
       <div class="footer-social">
-        <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">ВКонтакте ↗</a>
-        <a href="https://wa.me/79935284619" target="_blank" rel="noopener">WhatsApp ↗</a>
+        <a href="${site.vk}" target="_blank" rel="noopener">ВКонтакте ↗</a>
+        <a href="https://wa.me/${site.whatsapp}" target="_blank" rel="noopener">WhatsApp ↗</a>
       </div>
     </div>
     <nav class="footer-nav" aria-label="Навигация в подвале">
@@ -361,8 +386,8 @@ const footer = () => `<footer class="footer">
     </nav>
     <div class="footer-contacts">
       <span>Клубы</span>
-      <a href="tel:+79935284619">Урбан-1 · +7 (993) 528-46-19</a>
-      <a href="tel:+79962181294">Урбан-2 · 8 (996) 218-12-94</a>
+      <a href="tel:${clubs.one.phoneHref}">${esc(clubs.one.name)} · ${esc(clubs.one.phone)}</a>
+      <a href="tel:${clubs.two.phoneHref}">${esc(clubs.two.name)} · ${esc(clubs.two.phone)}</a>
       <p>Урбан-1: 8:00–23:00<br>Урбан-2: 7:00–23:00<br>Сб–Вс: 8:00–22:00</p>
     </div>
     <div class="footer-concept">
@@ -373,8 +398,8 @@ const footer = () => `<footer class="footer">
     </div>
   </div>
   <div class="container footer-bottom">
-    <span>© 2026 Urban Gym · Глазов</span>
-    <span>Не является публичной офертой</span>
+    <span>© 2026 ${esc(site.name)} · ${esc(site.city)}</span>
+    <span>${esc(site.footerNote)}</span>
     <a href="#top">Наверх ↑</a>
   </div>
 </footer>`;
@@ -384,6 +409,7 @@ const modal = () => `<div class="modal" id="trainerModal" aria-hidden="true">
   <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalName">
     <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">×</button>
     <div class="modal-visual">
+      <img class="modal-photo" id="modalPhoto" alt="" hidden>
       <span class="modal-initials" id="modalInitials"></span>
       <span class="modal-badge" id="modalBadge"></span>
       <span class="modal-quote" id="modalQuote"></span>

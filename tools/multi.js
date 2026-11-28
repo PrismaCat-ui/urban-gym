@@ -1,6 +1,6 @@
 "use strict";
 
-const { trainers, classes, categories, plans, extras, faq, clubs, schedule } = require("./data");
+const { site, trainers, classes, categories, plans, extras, faq, clubs, schedule } = require("./data");
 const {
   esc,
   initials,
@@ -11,7 +11,7 @@ const {
   trainerCount
 } = require("./shared");
 
-const asset = (name) => `../assets/img/${name}`;
+const asset = (name) => (/^(https?:|data:)/.test(name) ? name : `../assets/img/${name}`);
 
 const navItems = [
   ["index.html", "Главная"],
@@ -44,11 +44,11 @@ const head = (title, description) => `<!doctype html>
 const header = (active) => `<header class="m-header" id="mHeader">
   <div class="m-topline">
     <div class="m-container m-topline-inner">
-      <span>Глазов · Удмуртская Республика</span>
+      <span>${esc(site.city)} · Удмуртская Республика</span>
       <div class="m-topline-links">
-        <a href="tel:+79935284619">+7 (993) 528-46-19</a>
+        <a href="tel:${clubs.one.phoneHref}">${esc(clubs.one.phone)}</a>
         <span class="m-dot"></span>
-        <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">ВКонтакте ↗</a>
+        <a href="${site.vk}" target="_blank" rel="noopener">ВКонтакте ↗</a>
       </div>
     </div>
   </div>
@@ -66,7 +66,7 @@ const header = (active) => `<header class="m-header" id="mHeader">
         .join("")}
     </nav>
     <div class="m-header-actions">
-      <a class="m-header-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+      <a class="m-header-phone" href="tel:${clubs.one.phoneHref}">${esc(clubs.one.phone)}</a>
       <a class="m-btn m-btn--dark m-btn--sm" href="contacts.html#form">Записаться</a>
       <button class="m-burger" id="mBurger" type="button" aria-label="Открыть меню" aria-controls="mNav" aria-expanded="false">
         <span></span><span></span>
@@ -82,10 +82,10 @@ const footer = () => `<footer class="m-footer">
         <span class="m-logo-mark">UG</span>
         <span class="m-logo-text">URBAN<br><b>GYM</b></span>
       </a>
-      <p>Спортивный клуб «Урбан Джим».<br>Два клуба в Глазове: Первомайская, 1 и Сулимова, 88.</p>
+      <p>${esc(site.legalName)}.<br>Два клуба в ${esc(site.city)}: ${esc(clubs.one.address)} и ${esc(clubs.two.address)}.</p>
       <div class="m-social">
-        <a href="https://vk.com/urban_gym" target="_blank" rel="noopener">ВКонтакте ↗</a>
-        <a href="https://wa.me/79935284619" target="_blank" rel="noopener">WhatsApp ↗</a>
+        <a href="${site.vk}" target="_blank" rel="noopener">ВКонтакте ↗</a>
+        <a href="https://wa.me/${site.whatsapp}" target="_blank" rel="noopener">WhatsApp ↗</a>
       </div>
     </div>
     <nav class="m-footer-nav" aria-label="Навигация в подвале">
@@ -94,8 +94,8 @@ const footer = () => `<footer class="m-footer">
     </nav>
     <div class="m-footer-contacts">
       <span>Клубы</span>
-      <a href="tel:+79935284619">Урбан-1 · +7 (993) 528-46-19</a>
-      <a href="tel:+79962181294">Урбан-2 · 8 (996) 218-12-94</a>
+      <a href="tel:${clubs.one.phoneHref}">${esc(clubs.one.name)} · ${esc(clubs.one.phone)}</a>
+      <a href="tel:${clubs.two.phoneHref}">${esc(clubs.two.name)} · ${esc(clubs.two.phone)}</a>
       <p>Урбан-1: 8:00–23:00<br>Урбан-2: 7:00–23:00<br>Сб–Вс: 8:00–22:00</p>
     </div>
     <div class="m-footer-concept">
@@ -106,8 +106,8 @@ const footer = () => `<footer class="m-footer">
     </div>
   </div>
   <div class="m-container m-footer-bottom">
-    <span>© 2026 Urban Gym · Глазов</span>
-    <span>Не является публичной офертой</span>
+    <span>© 2026 ${esc(site.name)} · ${esc(site.city)}</span>
+    <span>${esc(site.footerNote)}</span>
     <a href="#top">Наверх ↑</a>
   </div>
 </footer>`;
@@ -117,6 +117,7 @@ const modal = () => `<div class="m-modal" id="mTrainerModal" aria-hidden="true">
   <div class="m-modal-panel" role="dialog" aria-modal="true" aria-labelledby="mModalName">
     <button class="m-modal-close" type="button" data-close-modal aria-label="Закрыть">×</button>
     <div class="m-modal-visual">
+      <img class="m-modal-photo" id="mModalPhoto" alt="" hidden>
       <span class="m-modal-initials" id="mModalInitials"></span>
       <span class="m-modal-badge" id="mModalBadge"></span>
       <span class="m-modal-quote" id="mModalQuote"></span>
@@ -168,9 +169,9 @@ const ticker = () => `<div class="m-ticker" aria-hidden="true">
 const homeHero = () => `<section class="m-hero">
   <div class="m-container m-hero-grid">
     <div class="m-hero-copy">
-      <p class="m-eyebrow"><span></span> Спортивный клуб · 2 локации</p>
-      <h1 class="m-hero-title">ДВИЖЕНИЕ<br>БЕЗ <em>пауз</em></h1>
-      <p class="m-lead">Железо, групповые, бассейн, единоборства и дети. Место в Глазове, где тело становится сильнее, а голова — спокойнее.</p>
+      <p class="m-eyebrow"><span></span> ${esc(site.heroMulti.eyebrow)}</p>
+      <h1 class="m-hero-title">${esc(site.heroMulti.line1)}<br>${esc(site.heroMulti.line2)} <em>${esc(site.heroMulti.accent)}</em></h1>
+      <p class="m-lead">${esc(site.heroMulti.lead)}</p>
       <div class="m-hero-actions">
         <a class="m-btn m-btn--dark" href="classes.html">Выбрать тренировку <span>↗</span></a>
         <a class="m-link-arrow" href="prices.html">Смотреть цены <span>→</span></a>
@@ -249,7 +250,7 @@ const directions = () => {
 
 const coachCard = (t) => `<button class="m-coach-card" type="button" data-open-trainer="${t.id}" data-cat="${t.cat.join(" ")}">
   <span class="m-coach-top">
-    <span class="m-coach-initials">${esc(initials(t.name))}</span>
+    ${t.photo ? `<img class="m-coach-photo" src="${asset(t.photo)}" alt="${esc(t.name)}" loading="lazy">` : `<span class="m-coach-initials">${esc(initials(t.name))}</span>`}
     ${t.badge ? `<span class="m-coach-badge">${esc(t.badge)}</span>` : '<span class="m-coach-badge m-coach-badge--empty"></span>'}
   </span>
   <span class="m-coach-name">${esc(t.name)}</span>
@@ -287,7 +288,7 @@ const schedulePreview = () => {
         <a class="m-btn m-btn--dark" href="schedule.html">Полное расписание <span>↗</span></a>
       </div>
       <div class="m-mini-schedule">
-        <div class="m-mini-head"><span>Понедельник · Урбан-1</span><span>23.11</span></div>
+        <div class="m-mini-head"><span>${esc(schedule.one.days[0].label)} · ${esc(clubs.one.name)}</span><span>${esc(schedule.one.days[0].date)}</span></div>
         ${monday
           .map(
             (item) => `<div class="m-mini-row">
@@ -357,7 +358,7 @@ const cta = () => `<section class="m-cta">
     </div>
     <div class="m-cta-actions">
       <a class="m-btn m-btn--yellow" href="contacts.html#form">Записаться <span>↗</span></a>
-      <a class="m-cta-phone" href="tel:+79935284619">+7 (993) 528-46-19</a>
+      <a class="m-cta-phone" href="tel:${clubs.one.phoneHref}">${esc(clubs.one.phone)}</a>
       <p>Урбан-1: 8:00–23:00 · Урбан-2: 7:00–23:00 · Сб–Вс: 8:00–22:00</p>
     </div>
   </div>
@@ -437,7 +438,7 @@ function classesPage() {
 
 const trainerCard = (t) => `<button class="m-coach-card" type="button" id="${t.id}" data-open-trainer="${t.id}" data-cat="${t.cat.join(" ")}">
   <span class="m-coach-top">
-    <span class="m-coach-initials">${esc(initials(t.name))}</span>
+    ${t.photo ? `<img class="m-coach-photo" src="${asset(t.photo)}" alt="${esc(t.name)}" loading="lazy">` : `<span class="m-coach-initials">${esc(initials(t.name))}</span>`}
     ${t.badge ? `<span class="m-coach-badge">${esc(t.badge)}</span>` : '<span class="m-coach-badge m-coach-badge--empty"></span>'}
   </span>
   <span class="m-coach-name">${esc(t.name)}</span>
@@ -496,7 +497,7 @@ function schedulePage() {
     body: `${pageHero({
       crumbs: "Расписание",
       title: "РАСПИСАНИЕ",
-      intro: "Групповые занятия на 23–29 ноября для двух клубов. Выбери клуб и день. Предварительная запись обязательна: приложение fitness365 или телефон клуба.",
+      intro: `Групповые занятия на ${site.scheduleWeek} для двух клубов. Выбери клуб и день. Предварительная запись обязательна: приложение fitness365 или телефон клуба.`,
       aside: `<p class="m-pagehero-note">Расписание может меняться · уточняйте у администратора</p>`
     })}
     <section class="m-section m-schedule-page">
@@ -554,7 +555,7 @@ function pricesPage() {
       crumbs: "Цены",
       title: "ЦЕНЫ",
       intro: "Простые тарифы без скрытых платежей. «Месяц» и «Год» действуют в обоих клубах. Актуальные условия уточняйте у администратора.",
-      aside: `<p class="m-pagehero-note">Не является публичной офертой</p>`
+      aside: `<p class="m-pagehero-note">${esc(site.footerNote)}</p>`
     })}
     <section class="m-section m-plans-section">
       <div class="m-container">
@@ -597,6 +598,14 @@ function pricesPage() {
 }
 
 function contactsPage() {
+  const recipients =
+    Array.isArray(site.leadRecipients) && site.leadRecipients.length
+      ? site.leadRecipients
+      : [
+          { id: "urban-1", label: clubs.one.name, note: clubs.one.address, wa: clubs.one.whatsapp || "79935284619", default: true },
+          { id: "urban-2", label: clubs.two.name, note: clubs.two.address, wa: clubs.two.whatsapp || "79962181294", default: false }
+        ];
+
   const card = (club, index) => `<article class="m-contact-club">
     <div class="m-contact-media"><img src="${asset(club.image)}" alt="${esc(club.name)}" loading="lazy"><span>0${index + 1}</span></div>
     <div class="m-contact-body">
@@ -630,16 +639,26 @@ function contactsPage() {
             <h2 class="m-display">Напиши <em>нам</em></h2>
             <p>Оставь имя и телефон — откроется WhatsApp с готовым сообщением. Или позвони напрямую: подскажем, с чего начать.</p>
             <div class="m-contact-direct">
-              <a href="tel:+79935284619"><span>Урбан-1</span>+7 (993) 528-46-19</a>
-              <a href="tel:+79962181294"><span>Урбан-2</span>8 (996) 218-12-94</a>
-              <a href="https://vk.com/urban_gym" target="_blank" rel="noopener"><span>ВКонтакте</span>@urban_gym ↗</a>
+              <a href="tel:${clubs.one.phoneHref}"><span>${esc(clubs.one.name)}</span>${esc(clubs.one.phone)}</a>
+              <a href="tel:${clubs.two.phoneHref}"><span>${esc(clubs.two.name)}</span>${esc(clubs.two.phone)}</a>
+              <a href="${site.vk}" target="_blank" rel="noopener"><span>ВКонтакте</span>@urban_gym ↗</a>
             </div>
           </div>
-          <form class="m-lead-form js-lead-form" data-club="Урбан-1" novalidate>
+          <form class="m-lead-form js-lead-form" data-club="${esc(clubs.one.name)}" data-wa="${esc(clubs.one.whatsapp)}" novalidate>
             <label class="m-field"><span>Как тебя зовут</span><input type="text" name="name" autocomplete="name" placeholder="Имя" required></label>
             <label class="m-field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
             <label class="m-field"><span>Клуб</span>
-              <select name="club"><option>Урбан-1 · Первомайская, 1</option><option>Урбан-2 · Сулимова, 88</option><option>Пока не выбрал</option></select>
+              <select name="club"><option>${esc(clubs.one.name)} · ${esc(clubs.one.address)}</option><option>${esc(clubs.two.name)} · ${esc(clubs.two.address)}</option><option>Пока не выбрал</option></select>
+            </label>
+            <label class="m-field"><span>Куда отправить</span>
+              <select name="recipient">
+                ${recipients
+                  .map(
+                    (recipient) =>
+                      `<option value="${esc(recipient.id)}" data-wa="${esc(recipient.wa)}"${recipient.default ? " selected" : ""}>${esc(recipient.label)}${recipient.note ? ` · ${esc(recipient.note)}` : ""}</option>`
+                  )
+                  .join("")}
+              </select>
             </label>
             <label class="m-field"><span>Что интересует</span>
               <select name="goal">

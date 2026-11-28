@@ -1020,6 +1020,8 @@ ul {
 }
 
 .trainer-top {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -1027,7 +1029,30 @@ ul {
   min-height: 148px;
 }
 
+.trainer-photo {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 64%;
+  object-fit: cover;
+  object-position: center 24%;
+  filter: saturate(0.78) contrast(1.04);
+  -webkit-mask-image: linear-gradient(#000 58%, transparent 100%);
+  mask-image: linear-gradient(#000 58%, transparent 100%);
+  transition: opacity 0.35s ease, filter 0.35s ease;
+}
+
+.trainer-card:hover .trainer-photo {
+  opacity: 0.28;
+  filter: grayscale(1);
+}
+
 .trainer-index {
+  position: relative;
+  z-index: 2;
   font-family: var(--font-display);
   font-size: 11px;
   font-weight: 600;
@@ -2161,6 +2186,67 @@ ul {
   height: 300px;
   border: 1px solid rgba(11, 11, 11, 0.15);
   border-radius: 50%;
+}
+
+.modal-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  border: 0;
+  border-radius: 0;
+}
+
+.modal-visual.has-photo {
+  background: #111;
+  color: #fff;
+}
+
+.modal-visual.has-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.16) 0%, rgba(0, 0, 0, 0.24) 45%, rgba(0, 0, 0, 0.86) 100%);
+  pointer-events: none;
+}
+
+.modal-visual.has-photo[data-tone="light"] {
+  color: #0b0b0b;
+}
+
+.modal-visual.has-photo[data-tone="light"]::before {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.2) 45%, rgba(255, 255, 255, 0.82) 100%);
+}
+
+.modal-visual.has-photo::after {
+  display: none;
+}
+
+.modal-visual.has-photo .modal-initials {
+  display: none;
+}
+
+.modal-visual.has-photo .modal-badge {
+  position: relative;
+  z-index: 3;
+  border-color: currentColor;
+  color: inherit;
+  opacity: 0.85;
+}
+
+.modal-visual.has-photo .modal-quote {
+  position: relative;
+  z-index: 3;
+  color: inherit;
+  text-shadow: 0 1px 24px rgba(0, 0, 0, 0.35);
+}
+
+.modal-visual.has-photo[data-tone="light"] .modal-quote {
+  text-shadow: 0 1px 20px rgba(255, 255, 255, 0.45);
 }
 
 .modal-initials {
