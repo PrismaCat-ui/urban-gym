@@ -1,6 +1,22 @@
 (() => {
   "use strict";
 
+  const escapeHtml = (value) =>
+    String(value ?? "").replace(/[&<>"']/g, (character) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[character]);
+
+  const photoSrc = (value) => {
+    const text = String(value || "");
+    if (/^data:image\//i.test(text)) return text;
+    if (/^https?:\/\//i.test(text)) return text;
+    return `../assets/img/${text.replace(/^\.\.?\/+/, "")}`;
+  };
+
   const header = document.getElementById("header");
   const burger = document.getElementById("burger");
   const nav = document.getElementById("nav");
@@ -197,7 +213,7 @@
       if (!trainer) return;
       lastFocus = document.activeElement;
       if (trainer.photo) {
-        el.photo.src = /^(https?:|data:)/.test(trainer.photo) ? trainer.photo : `../assets/img/${trainer.photo}`;
+        el.photo.src = photoSrc(trainer.photo);
         el.photo.alt = trainer.name;
         el.photo.style.display = "block";
         el.initials.style.display = "none";
@@ -220,8 +236,8 @@
       el.role.textContent = trainer.role;
       el.name.textContent = trainer.name;
       el.bio.textContent = trainer.bio;
-      el.tags.innerHTML = trainer.tags.map((tag) => `<span>${tag}</span>`).join("");
-      el.classes.innerHTML = trainer.classes.map((item) => `<li>${item}</li>`).join("");
+      el.tags.innerHTML = (trainer.tags || []).map((tag) => `<span>${escapeHtml(tag)}</span>`).join("");
+      el.classes.innerHTML = (trainer.classes || []).map((item) => `<li>${escapeHtml(item)}</li>`).join("");
       modal.classList.add("is-open");
       modal.setAttribute("aria-hidden", "false");
       document.body.classList.add("is-locked");
@@ -295,10 +311,10 @@
       scheduleList.innerHTML = items
         .map(
           (item) => `<div class="schedule-item">
-          <span class="schedule-time">${item.time}</span>
-          <span class="schedule-title">${item.title}</span>
-          <span class="schedule-trainer">${item.trainer}</span>
-          <span class="schedule-room">${item.room}</span>
+          <span class="schedule-time">${escapeHtml(item.time)}</span>
+          <span class="schedule-title">${escapeHtml(item.title)}</span>
+          <span class="schedule-trainer">${escapeHtml(item.trainer)}</span>
+          <span class="schedule-room">${escapeHtml(item.room)}</span>
         </div>`
         )
         .join("");

@@ -21,8 +21,9 @@
   const photoSrc = (value) => {
     const text = String(value || "");
     if (!text) return "";
-    if (/^(https?:|data:)/.test(text)) return text;
-    return `../assets/img/${text}`;
+    if (/^data:image\//i.test(text)) return text;
+    if (/^https?:\/\//i.test(text)) return text;
+    return `../assets/img/${text.replace(/^\.\.?\/+/, "")}`;
   };
   const formatPhone = (value) => {
     const digits = String(value || "").replace(/\D/g, "");
