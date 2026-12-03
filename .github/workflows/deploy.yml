@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - "content.json"
-      - "assets/img/**"
+      - "assets/**"
       - "one/**"
       - "multi/**"
       - "admin/**"

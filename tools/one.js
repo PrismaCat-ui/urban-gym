@@ -12,6 +12,8 @@ const {
 } = require("./shared");
 
 const asset = (name) => (/^(https?:|data:)/.test(name) ? name : `../assets/img/${name}`);
+const SITE_URL = "https://prismacat-ui.github.io/urban-gym/";
+const SOCIAL_IMAGE = `${SITE_URL}assets/og-one.jpg`;
 
 const head = () => `<!doctype html>
 <html lang="ru">
@@ -23,9 +25,19 @@ const head = () => `<!doctype html>
   <meta name="theme-color" content="#0b0b0b">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Urban Gym">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="${SITE_URL}one/">
   <meta property="og:title" content="Urban Gym — твой город. Твоя форма.">
   <meta property="og:description" content="Железо, групповые, бассейн, единоборства и дети. Два клуба в Глазове.">
-  <meta property="og:image" content="${asset("hero-gym.jpg")}">
+  <meta property="og:image" content="${SOCIAL_IMAGE}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Одностраничный сайт Urban Gym">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Urban Gym — твой город. Твоя форма.">
+  <meta name="twitter:description" content="Железо, групповые, бассейн, единоборства и дети. Два клуба в Глазове.">
+  <meta name="twitter:image" content="${SOCIAL_IMAGE}">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
